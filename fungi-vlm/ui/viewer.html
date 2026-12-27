@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; img-src blob: data:">
+<title>三维标本 · 野生菌图像研究</title>
+<style>
+:root{font:15px system-ui,"Microsoft YaHei",sans-serif;color:#20342f;background:#f5f3ed;--line:#d8dcd0;--pine:#184d3f}
+*{box-sizing:border-box}
+body{margin:0}
+header{height:75px;padding:0 4vw;display:flex;align-items:center;gap:16px;background:#fdfcf9;border-bottom:1px solid var(--line)}
+header svg{width:36px;color:var(--pine)}
+header strong{font-size:19px;font-weight:650;letter-spacing:.08em}
+small,.muted{font-size:13px;color:#556b64;line-height:1.8}
+header small{margin-left:auto}
+main{display:grid;grid-template-columns: minmax(0,1fr) minmax(320px,26vw);min-height:calc(100dvh - 75px)}
+#stage{position:relative;min-height:500px;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#fdfcf8,#ebece4)}
+canvas{cursor:grab;position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+canvas:active{cursor:grabbing}
+#tag{position:absolute;top:26px;left:4vw;letter-spacing:.08em;font-size:14px;font-weight:600;pointer-events:none}
+#tools{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;gap:6px;align-items:center}
+button,.upload,input,select{font:inherit;color:inherit;background:#fffefa;border:1px solid #c8d0c4;border-radius:8px;padding:10px 14px}
+button,.upload,select{cursor:pointer}
+button,.upload{white-space:nowrap}
+button:hover,.upload:hover{background:#e3eee8;border-color:var(--pine)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #25735e}
+section{background:#fcfbf7;padding:clamp(23px,3vw,56px);border-left:1px solid var(--line);display:flex;flex-direction:column;gap:18px}
+h1{font-size:clamp(25px,2.5vw,40px);margin:8px 0 0;letter-spacing:.05em;font-weight:650}
+i{font:italic 20px Georgia,serif;display:block;margin:8px 0;color:var(--pine);overflow-wrap:anywhere}
+p{margin:6px 0}
+#identity{font-size:13px;letter-spacing:.15em;color:var(--pine);font-weight:600}
+dl{margin:0;display:grid;grid-template-columns:1fr auto;border-block:1px solid var(--line);padding:18px 0;gap:12px;color:#52645e}
+dd{margin:0;font-variant-numeric:tabular-nums;color:#183d33}
+input,select{display:block;width:100%;margin-top:8px;min-width:0}
+#browse{min-width:0}
+#open-library{width:100%;font-weight:600;background:#174e40;color:white;margin-bottom:9px}
+#open-library:hover{background:#0b392e}
+.upload{display:block;text-align:center;color:var(--pine);font-weight:600}
+#status{min-height:30px}
+#status[data-error="true"]{color:#9d370a}
+footer{margin-top:auto;border-top:1px solid var(--line);padding-top:16px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{display:flex;flex-direction:column}#stage{height:58svh;min-height:355px}header{height:60px}header small{display:none}section{border-left:0;border-top:1px solid var(--line);gap:13px}#tools{bottom:16px}#tag{top:16px}button{padding:9px 11px}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<header>
+<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20C4 11 12 5 20 5S36 11 37 20Q20 25 3 20ZM16 22Q17 29 13 34Q20 37 27 34Q23 29 24 22M11 18Q13 10 20 9M27 13L30 17"/></svg>
+<strong>菌类标本馆</strong><small>三维形态观察 &nbsp; / &nbsp; 本地离线浏览</small>
+</header>
+<main>
+<div id="stage">
+<canvas id="mesh" aria-label="标本三维网格，拖动可旋转，滚轮可缩放" tabindex="0"></canvas>
+<span id="tag">标本加载中</span>
+<div id="tools">
+<button id="less" title="缩小">−</button><button id="more" title="放大">＋</button>
+<button id="reset">复位</button><button id="show" aria-pressed="false">查看白模</button>
+</div>
+</div>
+<section>
+<div>
+<div id="identity">标本信息</div>
+<h1 id="name"></h1><i id="latin"></i>
+<p class="muted" id="other"></p>
+</div>
+<dl><dt>顶点</dt><dd id="vertices">—</dd><dt>三角面</dt><dd id="triangles">—</dd><dt>关联实拍</dt><dd id="photos">—</dd></dl>
+<div id="browse" hidden>
+<label for="filter">切换标本</label>
+<input id="filter" type="search" placeholder="按编号、中文名或学名查找">
+<select id="list" aria-label="标本清单"></select>
+</div>
+<div>
+<button id="open-library" type="button" hidden>打开标本库</button>
+<input id="library" hidden type="file" webkitdirectory multiple>
+<label class="upload" for="local">打开本地 GLB 文件</label>
+<input id="local" hidden type="file" accept=".glb">
+<p id="status" class="muted" role="status" aria-live="polite"></p>
+</div>
+<footer class="muted">拖动旋转，滚轮缩放。可将同批标本的 GLB 文件拖到左侧。<br>名称取自原始标本表，供形态研究与复核。</footer>
+</section>
+</main>
+<script id="vs" type="x-shader/x-vertex">#version 300 es
+precision highp float;
+layout(location=0) in vec3 pos;
+layout(location=1) in vec3 norm;
+layout(location=2) in vec2 uv;
+uniform vec3 center;
+uniform vec3 camera;
+uniform vec2 fit;
+uniform vec4 textureTransform;
+out vec3 normal;
+out vec3 surface;
+out vec2 coord;
+vec3 rotate(vec3 p){
+  float a=camera.x,b=camera.y;
+  p.xz=mat2(cos(a),-sin(a),sin(a),cos(a))*p.xz;
+  p.yz=mat2(cos(b),sin(b),-sin(b),cos(b))*p.yz;
+  return p;
+}
+void main(){
+  vec3 point=rotate(pos-center);
+  surface=point*camera.z;
+  gl_Position=vec4(point.xy*fit,-point.z*camera.z,1.);
+  normal=rotate(norm);
+  coord=uv*textureTransform.zw+textureTransform.xy;
+}
+</script>
+<script id="fs" type="x-shader/x-fragment">#version 300 es
+precision highp float;
+in vec3 normal;
+in vec3 surface;
+in vec2 coord;
+uniform sampler2D photo;
+uniform bool white;
+out vec4 color;
+void main(){
+  vec3 geometric=cross(dFdx(surface),dFdy(surface));
+  vec3 n=normalize(dot(normal,normal)>0.00001 ? normal : geometric);
+  float l=max(0.,dot(n,normalize(vec3(-.4,.7,.65))));
+  vec3 object=white?vec3(.88,.86,.80)*(.48+.57*l):texture(photo,coord).rgb*(.85+.22*l);
+  color=vec4(object,1.);
+}
+</script>
+<script id="payload" type="application/json">/*SPECIMENS*/</script>
+<script>/*VIEWER_LOGIC*/</script>
+</body>
+</html>

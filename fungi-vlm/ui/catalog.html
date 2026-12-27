@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>野生菌 · 实拍与三维对照</title>
+<style>
+:root{color-scheme:light;--ink:#172f27;--muted:#566b61;--border:#d9ded6;--green:#15523f;--sand:#f7f7f1;font:15px system-ui,'Microsoft YaHei',sans-serif;color:var(--ink);background:var(--sand)}
+*{box-sizing:border-box}
+body{margin:0}button,select,input{font:inherit;color:inherit;padding:9px 12px;border:1px solid var(--border);border-radius:7px;background:#fff;max-width:100%}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}button,select{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #218b62}
+header{border-bottom:1px solid var(--border);padding:17px 3vw;background:white;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header strong{font-size:19px;letter-spacing:.04em}header a:first-of-type{margin-left:auto}
+main{display:grid;max-width:1740px;margin:auto;grid-template-columns:270px minmax(0,1fr);min-height:calc(100vh - 80px)}
+aside{background:#fff;border-right:1px solid var(--border);padding:22px 15px 0;display:flex;flex-direction:column;gap:12px;min-width:0}
+#list{height:calc(100dvh - 230px);min-height:350px;overflow:auto;scrollbar-width:thin}
+#list button{text-align:left;width:100%;display:flex;gap:9px;align-items:center;border-color:transparent;padding:11px}
+#list button:hover{background:#f6f7f2}#list button[aria-current=true]{background:#e0eee5;color:var(--green)}
+#list span,.id{font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted)}
+#list em{font-size:14px;font-style:normal;margin-left:auto}#list label{display:block;font-weight:600;margin:16px 10px 4px;color:#30483b}
+section{padding:26px clamp(18px,3vw,52px);min-width:0}
+#counts,small,.tiny{color:var(--muted);font-size:13px;line-height:1.75}
+#counts{padding:0 6px;white-space:pre-line}
+.title,.line{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.title{justify-content:space-between}.line{margin-top:16px}
+h1{font-size:clamp(26px,3vw,36px);font-weight:630;margin:3px 0}i{color:var(--muted);font:italic 21px Georgia,serif}
+.choices{display:flex;gap:8px}
+#record{padding-block:10px 18px;line-height:1.9;color:#3c5a4f}
+#evidence{padding:3px 10px;font-size:13px;background:#e4eee4;border-radius:4px;display:inline-block}
+#evidence.caution{background:#f7e6c7;color:#83502a}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{min-width:0;background:white;border-radius:14px;border:1px solid var(--border);overflow:hidden}
+article h2{font-size:16px;font-weight:600;padding:14px 16px;margin:0;display:flex;gap:12px;align-items:center}
+article h2 small{font-weight:400;margin-left:auto}
+.big{display:block;position:relative;background:#edefeb;cursor:zoom-in}
+.big img{width:100%;height:clamp(245px,31vw,475px);display:block;object-fit:contain}
+#renderView{background:white}
+.strip{padding:14px;display:flex;gap:7px;overflow-x:auto;scrollbar-width:thin}
+.strip button{border-radius:4px;flex:0 0 52px;height:47px;padding:1px;border:2px solid transparent;overflow:hidden}
+.strip button[aria-current=true]{border-color:#10805b}.strip img{width:100%;height:100%;object-fit:cover;display:block}
+button:hover{border-color:var(--green)}
+.line button{font-size:14px;padding:7px 12px}.line button[aria-current=true]{background:#154b39;color:white}
+footer{border-top:1px solid var(--border);margin-top:22px;padding-top:15px;max-width:90ch}
+@media(max-width:960px){main{grid-template-columns:220px minmax(0,1fr)}.grid{grid-template-columns:1fr}.big img{height:360px}}
+@media(max-width:680px){header{padding:12px 18px;gap:12px}header a:first-of-type{margin-left:0}header strong{display:block;width:100%}
+main{display:block}aside{padding:12px 16px;border-bottom:1px solid var(--border)}#list{height:120px;min-height:0}
+section{padding:22px 16px}.big img{height:290px}#list label{margin-top:4px}.line{gap:8px}.title{gap:8px}}
+</style></head>
+<body>
+<header><strong>实拍与三维对照</strong>
+<select id="profile" aria-label="数据范围"><option value="strict">严格子集</option><option value="forest">林下候选</option><option value="mixed">混合来源</option></select>
+<a href="单图归属复核.html">单图归属 ↗</a><a href="跨组图片复核.html">近重复复核 ↗</a><a href="../三维标本.html">三维标本库 ↗</a></header>
+<main><aside><input type="search" placeholder="标本号、中文名或学名" id="search" aria-label="筛选标本">
+<div id="counts"></div><nav id="list" aria-label="已知类标本"></nav></aside>
+<section>
+<div class="title"><div><span id="meta" class="id"></span><h1 id="name"></h1><i id="latin"></i></div>
+<div class="choices"><button id="prev">上一件</button><button id="next">下一件</button></div></div>
+<div id="record"><span id="habitat"></span> &nbsp; <span id="evidence"></span></div>
+<div class="grid">
+<article><h2>实拍照片<small id="photoCount"></small></h2><a class="big" target="_blank" rel="noopener" id="photoView"><img alt="标本实拍"></a><div class="strip" id="photos"></div></article>
+<article><h2>三维渲染<small id="angle"></small></h2><a class="big" target="_blank" rel="noopener" id="renderView"><img alt="标本渲染图"></a><div class="strip" id="renders"></div></article>
+</div>
+<div class="line" id="family"></div>
+<footer class="tiny">点击缩略图切换角度，点击大图查看原始文件。两栏来自同一标本，视角未逐一对齐。A、B 表示来源划分，轮流作为训练和留出侧。三维渲染只用于 M2 的训练侧。已有名称比对记录仅供复核，不代表最终鉴定。</footer>
+</section></main>
+<script type="application/json" id="specimens">/*SPECIMEN_DATA*/</script>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const all=JSON.parse(byId("specimens").textContent);
+const text=(id,v)=>{byId(id).textContent=v};
+const add=(p,t,v="")=>{const e=document.createElement(t);e.textContent=v;p.append(e);return e};
+const select=(node,on)=>node.setAttribute("aria-current",String(on));
+const angles={a:"视角 A",b:"视角 B",top:"顶部",bottom:"底部",up:"仰视",oblique45:"斜视 45°"};
+let table,shown=[],current;
+function strip(name,view,images,captions) {
+ const rail=byId(name),anchor=byId(view);
+ rail.replaceChildren();
+ anchor.hidden=images.length===0;
+ anchor.style.display=images.length?"block":"none";
+ if(!images.length){text("angle","无合格渲染图");return}
+ function show(n) {
+   anchor.href=images[n];anchor.firstElementChild.src=images[n];
+   text(name==="photos"?"photoCount":"angle",captions[n]+"　"+(n+1)+" / "+images.length);
+   [...rail.children].forEach((b,i)=>select(b,n===i));
+ }
+ images.forEach((path,n)=>{
+   const b=add(rail,"button");b.title=captions[n]+" "+(n+1);
+   b.setAttribute("aria-label",b.title);const img=add(b,"img");img.src=path;img.alt="";
+   b.onclick=()=>show(n);
+ });
+ rail.scrollLeft=0;show(0);
+}
+function choose(r,scroll=true) {
+ if(!r)return;
+ current=r;
+ text("meta","标本 "+r.id+"　/　来源组 "+r.group+"　/　"+r.side+" 侧");
+ text("name",r.name.split(/[、/]/)[0].trim()||"未定中文名");
+ text("latin",r.label);text("habitat",r.habitat||"来源未记录");
+ const ok=r.match==="True";
+ text("evidence",ok?"已有名称相符记录":r.match==="False"?"已有名称不一致记录":"缺少已有比对记录");
+ byId("evidence").classList.toggle("caution",!ok);
+ strip("photos","photoView",r.photos,r.photos.map(()=>"实拍"));
+ const keys=Object.keys(angles).filter(k=>r.renders[k]);
+ strip("renders","renderView",keys.map(k=>r.renders[k]),keys.map(k=>angles[k]));
+ const family=byId("family");family.replaceChildren();add(family,"span","同类标本");
+ for(const member of table.rows.filter(z=>z.label===r.label)){
+  const b=add(family,"button",member.id+" · "+member.side+" 侧");select(b,member.id===r.id);
+  b.onclick=()=>{if(!shown.includes(member)){byId("search").value="";filter()}choose(member)};
+ }
+ document.querySelectorAll("nav button").forEach(b=>{
+   const on=b.dataset.id===String(r.id);select(b,on);
+   if(on&&scroll)b.scrollIntoView({block:"nearest"});
+ });
+}
+function filter(){
+ const q=byId("search").value.trim().toLowerCase();
+ shown=table.rows.filter(r=>(r.id+" "+r.label+" "+r.name).toLowerCase().includes(q));
+ const list=byId("list");list.replaceChildren();
+ let last="";
+ for(const r of shown){
+  if(last!==r.label){add(list,"label",r.name.split(/[、/]/)[0].trim()||r.label);last=r.label}
+  const b=add(list,"button");b.dataset.id=r.id;
+  add(b,"span","#"+r.id);b.append("组 "+r.group);add(b,"em",r.side+" 侧");
+  b.onclick=()=>choose(r,false);
+ }
+ if(!shown.length)add(list,"label","暂无匹配，保留当前标本。");
+ for(const k of ["prev","next"])byId(k).disabled=!shown.length;
+ choose(shown[0],false);
+}
+function init(){
+ table=all[byId("profile").value];
+ const s=table.stats;text("counts",s.classes+" 类 · "+s.groups+" 组 · "+s.specimens+" 个标本\n"+s.images+" 张实拍 · "+table.renders+" 张渲染");
+ byId("search").value="";filter();byId("list").scrollTop=0;
+}
+byId("profile").onchange=init;byId("search").oninput=filter;
+for(const [k,step] of [["prev",-1],["next",1]]){
+ byId(k).onclick=()=>choose(shown[(shown.indexOf(current)+step+shown.length)%shown.length]);
+}
+init();
+</script></body></html>

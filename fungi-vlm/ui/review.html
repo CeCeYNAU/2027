@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' file:">
+<title>跨来源图片复核</title>
+<style>
+:root{font:15px system-ui,"Microsoft YaHei",sans-serif;color:#163e32;background:#f5f4ef}
+body{margin:0 auto;max-width:1320px;padding:3vw}h1{letter-spacing:.08em;font-size:28px;margin:0 0 10px}
+p{line-height:1.7;color:#52615a;margin:4px 0}.bar{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin:22px 0}
+select,button{background:white;border:1px solid #acbbac;color:inherit;border-radius:7px;padding:9px;font:inherit}
+button{background:#1e5844;color:white;cursor:pointer;margin-left:auto}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr));gap:18px}
+article{padding:16px;background:#fffcf8;border:1px solid #e0e2da;border-radius:13px;display:flex;flex-direction:column;gap:12px}
+b{font-size:15px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0}
+figure{margin:0;min-width:0}img{width:100%;display:block;aspect-ratio:1.27;object-fit:contain;background:#edeee8;border-radius:5px}
+figcaption{padding-top:8px;line-height:1.6;font:italic 16px Georgia,serif;overflow-wrap:anywhere}
+small{font-size:13px;color:#56665e}article label{margin-top:auto;font-size:14px}input{accent-color:#194b37}
+article:has(input:checked){border-color:#194b37;background:#e5f2e5}
+</style></head><body>
+<h1>跨来源图片复核</h1>
+<p>候选依据是图片指纹接近或视觉特征相似。点击图片可看原图。相同背景、支架和拍摄角度也会产生相似结果。</p>
+<p>只在核实两个标本来自同一来源后勾选。导出仅保存已确认的关联，不会改动原图或自动改变标签。</p>
+<div class="bar"><select id="scope" aria-label="切换范围"><option value="strict">严格子集 · 跨集合</option><option value="forest">林下候选 · 跨集合</option><option value="mixed">混合来源 · 跨集合</option><option value="strong">高优先级候选</option><option value="all">本页全部候选</option></select>
+<label><input type="checkbox" id="same"> 仅看学名相同</label><span id="count"></span><button id="save">导出已确认关联</button></div>
+<main></main>
+<script type="application/json" id="pairs">/*PAIRS*/</script>
+<script>
+const pairs=JSON.parse(document.getElementById("pairs").textContent);
+const chosen=new Map(), scope=document.getElementById("scope"), same=document.getElementById("same");
+const out=document.querySelector("main");
+function add(p,tag,text=""){
+ const d=document.createElement(tag); d.textContent=text;p.append(d);return d;
+}
+function render(){
+ out.replaceChildren();
+ const filtered=pairs.filter(r=>(!same.checked||r.species_a===r.species_b) &&
+   (scope.value==="all"||r.profiles.includes(scope.value)||r.flag===scope.value));
+ document.getElementById("count").textContent=filtered.length+" 对候选 · 已关联 "+chosen.size+" 对标本";
+ for(const item of filtered){
+   const ids=[Number(item.specimen_a),Number(item.specimen_b)].sort((a,b)=>a-b),key=ids.join(":");
+   const r=add(out,"article");
+   add(r,"b","标本 "+item.specimen_a+"  /  "+item.specimen_b+"　"+(item.flag==="strong"?"优先复核":"常规复核"));
+   const row=add(r,"div");row.className="pair";
+   for(const code of ["a","b"]){
+    const f=add(row,"figure"),a=add(f,"a");
+    a.target="_blank";a.rel="noopener";a.href=item["url_"+code];
+    const im=add(a,"img");im.loading="lazy";im.src=a.href;im.alt=item["file_"+code];
+    add(f,"figcaption",item["species_"+code]||"未定名");
+    add(f,"small",item["file_"+code].split("/").pop()+" · 组 "+item["group_"+code]);
+   }
+   add(r,"small","pHash 距离 "+item.phash_distance+"　dHash 距离 "+item.dhash_distance+"　余弦相似度 "+Number(item.cosine).toFixed(3));
+   const label=add(r,"label"),check=add(label,"input");check.type="checkbox"; check.checked=chosen.has(key);
+   label.append(" 已核实标本 "+ids.join(" 和 ")+" 属于同一来源");
+   check.onchange=()=>{if(check.checked)chosen.set(key,ids);else chosen.delete(key);render()};
+ }
+}
+scope.onchange=same.onchange=render;
+document.getElementById("save").onclick=()=>{
+ const data=new Blob([JSON.stringify({links:[...chosen.values()],confirmed:{},exclude:[]},null,2)],{type:"application/json"});
+ const a=document.createElement("a"); a.href=URL.createObjectURL(data);a.download="review.json";a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+render();
+</script></body></html>

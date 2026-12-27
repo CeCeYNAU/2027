@@ -1,0 +1,4 @@
+# Preserve the exact bytes used by the tested offline source archive on Windows.
+fungi-vlm/** -text
+Start-Training.cmd text eol=crlf
+Install-Training.ps1 text eol=crlf
