@@ -1,0 +1,1343 @@
+{
+  "version": 1,
+  "block_size": 33554432,
+  "data": {
+    "tag": "fungi-data-20261227-a2cee8c4",
+    "archive": "fungi-data.zip",
+    "bytes": 686737060,
+    "sha256": "a2cee8c4bd7f72ac4c10a41cff3f1e8a85b5d446133cb974f8de2ce57f6e7a48",
+    "parts": [
+      {
+        "name": "fungi-data-000.aes",
+        "bytes": 16777244,
+        "sha256": "a82cdd74594db6ab01add41e71489bc939b8a50eb77cb5ffa9bea92f2d9fe770"
+      },
+      {
+        "name": "fungi-data-001.aes",
+        "bytes": 16777244,
+        "sha256": "6fba6255e5d713a2e5d3c31006612618b3f5f3c1dda76384e971b92a4bd993d7"
+      },
+      {
+        "name": "fungi-data-002.aes",
+        "bytes": 16777244,
+        "sha256": "316a163312dc066899685a941675a8c33f43b0773f1d1ab061f0ca4d5ca875c4"
+      },
+      {
+        "name": "fungi-data-003.aes",
+        "bytes": 16777244,
+        "sha256": "0794d34f55b6176499cf9ecc6246d945804021e665aa5997c466f959eb8b83f6"
+      },
+      {
+        "name": "fungi-data-004.aes",
+        "bytes": 16777244,
+        "sha256": "4854cb35f50f9717ce3703cc8945d49291f7bed5a390afd1c8513deb12837fc5"
+      },
+      {
+        "name": "fungi-data-005.aes",
+        "bytes": 16777244,
+        "sha256": "a9d8527b9c79ca23eee8cd06cf33c195ab0df88ebb76fd3268b69a2421aed61f"
+      },
+      {
+        "name": "fungi-data-006.aes",
+        "bytes": 16777244,
+        "sha256": "676ef657df548e42076d34d3608f2c47466ac0fae57c50b7f551ad22a38baa3a"
+      },
+      {
+        "name": "fungi-data-007.aes",
+        "bytes": 16777244,
+        "sha256": "85a78d08057b05047c1a1c7a07eefc4672a6ed15756416b1fdcc9a87deecec46"
+      },
+      {
+        "name": "fungi-data-008.aes",
+        "bytes": 16777244,
+        "sha256": "2d7b88309eb67b4666a1140613ecf1b0a115e260a4da088b66b177957a8e231f"
+      },
+      {
+        "name": "fungi-data-009.aes",
+        "bytes": 16777244,
+        "sha256": "45645879d1d4627b0ff6aecf5beb35b86fc9b86ab133938956091594efbfb570"
+      },
+      {
+        "name": "fungi-data-010.aes",
+        "bytes": 16777244,
+        "sha256": "34c2c7fa76afbcad7b9dea69df588cb3d2aa33c930820d92e8485551b1d1c195"
+      },
+      {
+        "name": "fungi-data-011.aes",
+        "bytes": 16777244,
+        "sha256": "6c9cc5e1b90b56eac4c9daa35e0f9e30a1cb4653ad491c7b5070a1c862a5b091"
+      },
+      {
+        "name": "fungi-data-012.aes",
+        "bytes": 16777244,
+        "sha256": "0271198fb0bf22906598497b777efe13dafab0017ae4d2cbf0b4f91412b18223"
+      },
+      {
+        "name": "fungi-data-013.aes",
+        "bytes": 16777244,
+        "sha256": "822713d9642540629e6b1d6ebc54037889e2b05ce09e04dd65729e0748e13736"
+      },
+      {
+        "name": "fungi-data-014.aes",
+        "bytes": 16777244,
+        "sha256": "4d93e16469027268a7b0bfd219d4378c475fd4bab7ec4165e94cf394d223c16d"
+      },
+      {
+        "name": "fungi-data-015.aes",
+        "bytes": 16777244,
+        "sha256": "3c048d4cac741b5f9d2c6bddec60378d66ca9d3745fe1cb0c520e3d8329914e9"
+      },
+      {
+        "name": "fungi-data-016.aes",
+        "bytes": 16777244,
+        "sha256": "618e7e3edff5617ab7da48e268b170c7426c0fdd3710fc8f0886f4de31bab94d"
+      },
+      {
+        "name": "fungi-data-017.aes",
+        "bytes": 16777244,
+        "sha256": "39f9da5f3adfa2fde244ccedaf1b158b6dcbe49c80d8717e1614945169ba1e96"
+      },
+      {
+        "name": "fungi-data-018.aes",
+        "bytes": 16777244,
+        "sha256": "ec1e5846abb87f625d79e5dd2345041ea40b98fe3cb0461d2d0b1739256839c6"
+      },
+      {
+        "name": "fungi-data-019.aes",
+        "bytes": 16777244,
+        "sha256": "9d2cf4ba418b30a84edc82f06113f0710d2040921642284f965603005c47d49f"
+      },
+      {
+        "name": "fungi-data-020.aes",
+        "bytes": 16777244,
+        "sha256": "5dfe893dd1225289b6602af17cf2e4346c32c2e110b715a61dc3ecb99ab8e98c"
+      },
+      {
+        "name": "fungi-data-021.aes",
+        "bytes": 16777244,
+        "sha256": "2814c0b4d8a659070f9cb83b5f7fec0fb0cf656f6c34041aff1acf06381dfcca"
+      },
+      {
+        "name": "fungi-data-022.aes",
+        "bytes": 16777244,
+        "sha256": "222905e17651295061d7ebf20bc55e5974f44d97668e223c923ba95e73655966"
+      },
+      {
+        "name": "fungi-data-023.aes",
+        "bytes": 16777244,
+        "sha256": "92b5aa878d14ea789a6676779ec406a4a8346fbbf204739e36a3182f6ecaabb2"
+      },
+      {
+        "name": "fungi-data-024.aes",
+        "bytes": 16777244,
+        "sha256": "52706ac71bec1214d26d13658d879a995dbbdf5c42fb0ede31158830b97fb456"
+      },
+      {
+        "name": "fungi-data-025.aes",
+        "bytes": 16777244,
+        "sha256": "5ac5d4484e9fe128a3e3c1768b2e1e8aebe9ae2f6f4c3932d4481c7476635467"
+      },
+      {
+        "name": "fungi-data-026.aes",
+        "bytes": 16777244,
+        "sha256": "9bce497814b40aeaffcc779bf856a145a879c82e2c9b041654997d80f8acfb77"
+      },
+      {
+        "name": "fungi-data-027.aes",
+        "bytes": 16777244,
+        "sha256": "6b6973c6db21e5c6fb1f870a55213bff88d9ed49012fdefda41ba884ce8e15fa"
+      },
+      {
+        "name": "fungi-data-028.aes",
+        "bytes": 16777244,
+        "sha256": "7ec8d61a3968b506689b807e4243fe7d075469dd2a2724933bef25c06f0b856f"
+      },
+      {
+        "name": "fungi-data-029.aes",
+        "bytes": 16777244,
+        "sha256": "77133b541b172c080b95ccb51db0520cfead55a61bea94f2fd54fe01834b398d"
+      },
+      {
+        "name": "fungi-data-030.aes",
+        "bytes": 16777244,
+        "sha256": "bf83852e186536337a41094d26bd3815e0d938aefdff5eb0e031c6fb5e0f6873"
+      },
+      {
+        "name": "fungi-data-031.aes",
+        "bytes": 16777244,
+        "sha256": "8744c9a811386f1463dde1ee2f6767ffc2e5aeda1845745575f8e2d04400ee89"
+      },
+      {
+        "name": "fungi-data-032.aes",
+        "bytes": 16777244,
+        "sha256": "179cac119c9d2a9892eb2e68a2a2697936c597cd01a01150142412b648b7f9eb"
+      },
+      {
+        "name": "fungi-data-033.aes",
+        "bytes": 16777244,
+        "sha256": "43304c3ead69d36755ba3e245857adb02bed04989afdb88e35d3699f29ced5b2"
+      },
+      {
+        "name": "fungi-data-034.aes",
+        "bytes": 16777244,
+        "sha256": "922de2c61609b05f83cd522e58b1a5c77470c5dd9d89260ed97f200fb876aacb"
+      },
+      {
+        "name": "fungi-data-035.aes",
+        "bytes": 16777244,
+        "sha256": "bea722188c91e3d710d40826bc8d3a400f64acef20034691ec462a4c285d29d7"
+      },
+      {
+        "name": "fungi-data-036.aes",
+        "bytes": 16777244,
+        "sha256": "24e58be2f1f034863259648c242d552801a277d801c2201a9f7d6143c2a3eaaa"
+      },
+      {
+        "name": "fungi-data-037.aes",
+        "bytes": 16777244,
+        "sha256": "b264a5b42367457d9d0fa384853739f3b5d704c12fecb9083019627aaacbfeda"
+      },
+      {
+        "name": "fungi-data-038.aes",
+        "bytes": 16777244,
+        "sha256": "87e53b063d5175bf83ebe377560038ede75de3e929ea53a1038ab00ccdf7134a"
+      },
+      {
+        "name": "fungi-data-039.aes",
+        "bytes": 16777244,
+        "sha256": "d0e63ad639e260d96da0613827cbb5a8b5bce10f0f337ad3074d813d6965f4a7"
+      },
+      {
+        "name": "fungi-data-040.aes",
+        "bytes": 15648448,
+        "sha256": "e50551f894d7b1ec4919198a8c869ca2565c1f60c413123b8f835ceb8e1b9813"
+      }
+    ]
+  },
+  "decrypt": [
+    {
+      "name": "cffi-2.1.1-cp311-cp311-win_amd64.whl",
+      "bytes": 185096,
+      "sha256": "42f6930c31dc7f50732c9ae793c2786c7b6b044195967bbdde40bb9be81c4cc0",
+      "urls": [
+        "https://files.pythonhosted.org/packages/73/c0/77ba02423c2f7d7091143c45cd49e0e6575c4c1967394bb542bd923a9b74/cffi-2.1.1-cp311-cp311-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "cryptography-48.0.1-cp311-abi3-win_amd64.whl",
+      "bytes": 3817138,
+      "sha256": "39489bfca54c7a1f6b297efcd8bc608ab92d16c4ca631b0cad4da46724588b24",
+      "urls": [
+        "https://files.pythonhosted.org/packages/c5/69/0572c77dbace6fef72f33755bd52ea399c71367250d366237f8691826b9e/cryptography-48.0.1-cp311-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "pycparser-3.12-py3-none-any.whl",
+      "bytes": 62600,
+      "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+      "urls": [
+        "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl"
+      ]
+    }
+  ],
+  "wheels": [
+    {
+      "name": "accelerate-1.12.0-py3-none-any.whl",
+      "bytes": 380935,
+      "sha256": "3e2091cd341423207e2f084a6654b1efcd250dc326f2a37d6dde446e07cabb11",
+      "urls": [
+        "https://files.pythonhosted.org/packages/9f/d2/c581486aa6c4fbd7394c23c47b83fa1a919d34194e16944241daf9e762dd/accelerate-1.12.0-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "bitsandbytes-0.49.2-py3-none-win_amd64.whl",
+      "bytes": 55372289,
+      "sha256": "2e0ddd09cd778155388023cbe81f00afbb7c000c214caef3ce83386e7144df7d",
+      "urls": [
+        "https://files.pythonhosted.org/packages/b6/d4/501655842ad6771fb077f576d78cbedb5445d15b1c3c91343ed58ca46f0e/bitsandbytes-0.49.2-py3-none-win_amd64.whl"
+      ],
+      "blocks": [
+        "3b8d165b5a53a03f3e20de88f5bfae462ff12290ac6b540bf5de021483f3df1d",
+        "e29162175dcdffe2351db7804a05196bda661d9187ff3068a657e71155db31cc"
+      ]
+    },
+    {
+      "name": "certifi-2026.11.20-py3-none-any.whl",
+      "bytes": 127913,
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+      "urls": [
+        "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "charset_normalizer-3.5.3-cp311-cp311-win_amd64.whl",
+      "bytes": 212879,
+      "sha256": "cd5422fd4f8a7859846c9289e310dd95c0d1890c31819667942753e510f88f69",
+      "urls": [
+        "https://files.pythonhosted.org/packages/50/92/529dd4a3af41874d0cac3c495ec9622c1457cbe7b8276fa8b767235ab8d2/charset_normalizer-3.5.3-cp311-cp311-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "colorama-0.4.6-py2.py3-none-any.whl",
+      "bytes": 25335,
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "urls": [
+        "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "filelock-4.7.0-py3-none-any.whl",
+      "bytes": 250968,
+      "sha256": "4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b",
+      "urls": [
+        "https://files.pythonhosted.org/packages/98/67/9a25620cfe8714d1cbc824dfa137726f51c3f96907d03481d59dc4b9a826/filelock-4.7.0-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "fsspec-2026.9.0-py3-none-any.whl",
+      "bytes": 221738,
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+      "urls": [
+        "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "huggingface_hub-0.36.2-py3-none-any.whl",
+      "bytes": 566395,
+      "sha256": "48f0c8eac16145dfce371e9d2d7772854a4f591bcb56c9cf548accf531d54270",
+      "urls": [
+        "https://files.pythonhosted.org/packages/a8/af/48ac8483240de756d2438c380746e7130d1c6f75802ef22f3c6d49982787/huggingface_hub-0.36.2-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "idna-3.22-py3-none-any.whl",
+      "bytes": 70668,
+      "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+      "urls": [
+        "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "jinja2-3.1.6-py3-none-any.whl",
+      "bytes": 134899,
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "urls": [
+        "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "markupsafe-3.0.4-cp311-cp311-win_amd64.whl",
+      "bytes": 14328,
+      "sha256": "fdb4ca07ab75ffadab4a8b135ad59cdbb3156b99310f3d565370da74a15d6bd3",
+      "urls": [
+        "https://files.pythonhosted.org/packages/91/89/f2b509f7bf79352e40117824c1070dbeafd4df67031d3fa98165a3134228/markupsafe-3.0.4-cp311-cp311-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "mpmath-1.3.0-py3-none-any.whl",
+      "bytes": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "urls": [
+        "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "networkx-3.6.1-py3-none-any.whl",
+      "bytes": 2068504,
+      "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762",
+      "urls": [
+        "https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "numpy-2.2.6-cp311-cp311-win_amd64.whl",
+      "bytes": 12907455,
+      "sha256": "e8213002e427c69c45a52bbd94163084025f533a55a59d6f9c5b820774ef3303",
+      "urls": [
+        "https://files.pythonhosted.org/packages/31/0a/f354fb7176b81747d870f7991dc763e157a934c717b67b58456bc63da3df/numpy-2.2.6-cp311-cp311-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "packaging-26.4-py3-none-any.whl",
+      "bytes": 140049,
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "urls": [
+        "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "peft-0.18.1-py3-none-any.whl",
+      "bytes": 556960,
+      "sha256": "0bf06847a3551e3019fc58c440cffc9a6b73e6e2962c95b52e224f77bbdb50f1",
+      "urls": [
+        "https://files.pythonhosted.org/packages/b3/14/b4e3f574acf349ae6f61f9c000a77f97a3b315b4bb6ad03791e79ae4a568/peft-0.18.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "pillow-11.3.0-cp311-cp311-win_amd64.whl",
+      "bytes": 6986055,
+      "sha256": "1a992e86b0dd7aeb1f053cd506508c0999d710a8f07b4c791c63843fc6a807ac",
+      "urls": [
+        "https://files.pythonhosted.org/packages/f1/cc/29c0f5d64ab8eae20f3232da8f8571660aa0ab4b8f1331da5c2f5f9a938e/pillow-11.3.0-cp311-cp311-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "pip-25.3-py3-none-any.whl",
+      "bytes": 1778622,
+      "sha256": "9655943313a94722b7774661c21049070f6bbb0a1516bf02f7c8d5d9201514cd",
+      "urls": [
+        "https://files.pythonhosted.org/packages/44/3c/d717024885424591d5376220b5e836c2d5293ce2011523c9de23ff7bf068/pip-25.3-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "psutil-7.2.2-cp37-abi3-win_amd64.whl",
+      "bytes": 137737,
+      "sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988",
+      "urls": [
+        "https://files.pythonhosted.org/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "pyyaml-6.0.3-cp311-cp311-win_amd64.whl",
+      "bytes": 158763,
+      "sha256": "9f3bfb4965eb874431221a3ff3fdcddc7e74e3b07799e0e84ca4a0f867d449bf",
+      "urls": [
+        "https://files.pythonhosted.org/packages/da/e3/ea007450a105ae919a72393cb06f122f288ef60bba2dc64b26e2646fa315/pyyaml-6.0.3-cp311-cp311-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "regex-2026.12.28-cp311-cp311-win_amd64.whl",
+      "bytes": 291929,
+      "sha256": "925a3d12650f999ab933ad0fd272de1ebc161b3aad961fcecfe1824fe2adb5ba",
+      "urls": [
+        "https://files.pythonhosted.org/packages/2a/77/4d5865187363507591eba00bf6af7bbd500a14d7d2f9ae84c8086884198b/regex-2026.12.28-cp311-cp311-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "requests-2.34.2-py3-none-any.whl",
+      "bytes": 73075,
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+      "urls": [
+        "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "safetensors-0.7.0-cp38-abi3-win_amd64.whl",
+      "bytes": 341380,
+      "sha256": "d1239932053f56f3456f32eb9625590cc7582e905021f94636202a864d470755",
+      "urls": [
+        "https://files.pythonhosted.org/packages/5d/e6/ec8471c8072382cb91233ba7267fd931219753bb43814cbc71757bfd4dab/safetensors-0.7.0-cp38-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "setuptools-84.2.1-py3-none-any.whl",
+      "bytes": 876263,
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "urls": [
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "sympy-1.14.0-py3-none-any.whl",
+      "bytes": 6299353,
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "urls": [
+        "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "tokenizers-0.22.2-cp39-abi3-win_amd64.whl",
+      "bytes": 2747786,
+      "sha256": "c9ea31edff2968b44a88f97d784c2f16dc0729b8b143ed004699ebca91f05c48",
+      "urls": [
+        "https://files.pythonhosted.org/packages/65/71/0670843133a43d43070abeb1949abfdef12a86d490bea9cd9e18e37c5ff7/tokenizers-0.22.2-cp39-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "torch-2.9.1+cu126-cp311-cp311-win_amd64.whl",
+      "bytes": 2584537899,
+      "sha256": "8afd366413aeb51a4732042719f168fae6f4c72326e59e9bdbe20a5c5be52418",
+      "urls": [
+        "https://download.pytorch.org/whl/cu126/torch-2.9.1%2Bcu126-cp311-cp311-win_amd64.whl",
+        "https://download-r2.pytorch.org/whl/cu126/torch-2.9.1%2Bcu126-cp311-cp311-win_amd64.whl"
+      ],
+      "blocks": [
+        "2652ce4a5245ce034944b3ac2e74bb9dc58ecc742a61b49b1de609205090b7a2",
+        "582737136943ad63dfc1c371b463762aec0f82943b11156cf0e4b8a47d44de11",
+        "7393148944c15230e4b6a657fab32d8c043f372b39eac21a096d5703e5c5c059",
+        "7507629ac11885a20cdccbf5c8b7f1349f331234bacadb92cb5a94091fa88307",
+        "95bdd1374c556dab0a8ad2dbf623a6a1a8ca671d33ea8403537bf26a66e4ed8f",
+        "4763c63357eec37ff029298029653b10de0cc59f0ec2a50d00679e7819b08fea",
+        "0a6967f8d7b1e97ec642ddcb8deb203d9a80df085a2f1f84332464f1015a2b0a",
+        "5f5422f50917f79d60500ff8904857a215e737cc151c54c3b9c3fa04d2d293d0",
+        "d6da78dc31aee65bb457afd8018b83b9263bba5a5c66572a4788a7f33ae8130e",
+        "d58122d46e3ef05d5a121c2b1a7428142b84dc4f0206300352e3d3084b4c4589",
+        "80206497c80a268e2562b49a8b4f5dd77d70fb40c4e67e0e3f6e22a525d0b7a8",
+        "5d4674f8424c436cfba95e1173489aa308eb04fb4d315f34d1b15006e1d25d0f",
+        "3f3a26fbd35a61ae34ae4a649e015b1fa40243fe455fb5157183270ac7c8b647",
+        "c73890b1cf900759ef021f40507a20487ec4ed3d91b50389cfa22bd057d08525",
+        "1451558cc15f8fa7a7981a354b47b35bba692c722d61be97da518e4d63e351c4",
+        "37e253d16b964f5bb9d87a22c0332b087dcf9f6c7be4a61f93bdb58b38192665",
+        "637f173a9594d3b548c78c7bf6439422870cb5c00664ad0e40574bf3fb870383",
+        "e4a1edd94d5877cd2b1164beb1d51394ac2e7ed4b6e439811d6d0022e0e60261",
+        "a955bd72256bb146f2d33f0da093c4e387e8cacab5e19ec5b835d11031240f5e",
+        "b23282ba7aac3a6c4ab24c610bc7e4588a7a21f2a2c9f4e1fefffccb384c7e92",
+        "989f0fccd7a64ad1562d0ed999881cd4a2972b3a735babb4a2c0080f8f5f00d2",
+        "e33faeb0fc827f37d053a707d97ee80cc9750cbaa818a16a013c51a3c0954c02",
+        "74c723a0748438b3f8c6b08bd7a5c15d86b7443e80f5826b1e02eac4ba8fb17c",
+        "a0aa5a7be23f052a21d307fd0754fdf7046dc4044013291bda5aeffbfc196061",
+        "4888ccebd0a736c55f1b37a424d1c318003e43aff824e6e1c9d58d8452b6fc6c",
+        "80050a87f30326facb9077d05db83f71840ed3e4fd5319050a59e068751d97ad",
+        "a65ef9117cc5333670ae7860be6ae598955238c0eee298f49a30e53ad5b0e326",
+        "63e25ae75ad1eb5b37c54a6e3861b887a0a1eb3d7bd663f0cc990a45dc3b4063",
+        "6a56fbacf2c07609fd06b7ca92e21102eda192cc1596ff0af49aa897620359f5",
+        "0129d6f46d88b9384451e4857d89080cbc7f4a918dc19a2634f9086f9ca30458",
+        "c12e9c1b74798ed83b59fad9abf9468d3f1c64b4f6420b0e4befea1c8073ea0e",
+        "4bf844069d1317b06d0ba73590aac073744952da5f3c443b872397e214204df0",
+        "2931511d429289041e9064ad0aac0808c4dad99250782b387b61d9f73e63c965",
+        "4c2097fb81bbb2572c5a07578594c7063ec85889265c4f22ad6a1f78cb7313da",
+        "9c85467a4192e20b03dc9409582e1933888cc5d15be24f367243918f23788146",
+        "64c78cfd7bd0c33752c79e41f1cf4bb887598c9f8f44b102a28327d1f2a9a6d5",
+        "3ca5e7ec3a38a1e10ffcdace44bad3aa29d330285e4c77310a3358aa6bef2726",
+        "82147188f57810d3e74f2b67ed0bd89303970605f2ca3b41272549152b314ee6",
+        "d19caa05843936843a4cfd34462c0dc19d070268c12b21ad4e68e52a580be438",
+        "dc0e66637f3935a3399c5af9d707a4e05d76a0b2799c84bd435f3da60cc7eb89",
+        "376e2dd039f9112f751c4dc90aa1b37562b479a035019b73fd217ddcddb3d853",
+        "6cbbb8b1577407e56a34af7d25aad898498691cb2a393eaafc323f7663a66987",
+        "4bfd6fdffca0353306c8ad2db13ec245f6bd0a46346fcf2e391303988c7c985a",
+        "6213f4fb6bee8c98b8dace79f7c816ec09e99cbaca5d8be1dd01efb7c59e0b2f",
+        "7511eed389afff89933e4a308616edeff12462c0f9970d6eeb5d0caf1b8ffc62",
+        "462ddb0a6536630ab33d290fa70022c703b5d4f37faef24b6ec21736b31db4fb",
+        "e5c999f119921d4cf05ab114632b6fdf2c3c24aa4c729af39df501ade8c0a74b",
+        "16f260404faaa208a0577c4e8da89c19a5441437a3bd17f4c3974f4aeb775cd3",
+        "307d821c41e17a37573716b9a55cf7b1947141c8d0e8065be1f895793e414223",
+        "4722a96be8a337e916963d0287dee02e6f6d6c1d6540f173e338cc5e4bb16e23",
+        "9eda3c737430e1801197a7f137bb361cff0abd339131f7e5d0941fb83eb243ab",
+        "b1a8c0d9a7b2c5ba9a6e426c289a02d7021c4b947d5345e603e3920469335749",
+        "08e0acac8f0c7146640896cca19f4a7158205285c23ca51a2c8c8224267de2cd",
+        "07d7db8710d24bf2471e033e72ce5830d8bc27fa393c614e9794fe120ac463a8",
+        "c94243e6dc7270c2103a1f20bd635faa8afd5b5fe8eee14ad624064d9408ff85",
+        "3dd6cb406f32855068726b17aa6bca7d71e7547a88a638f047f586c73edcb020",
+        "882a5645aea83cd8b9c34101682eb3d14bb03474a8906cd59161d6def8b312fc",
+        "8c6bcaa40dfb65788888d684e49a56adf0f76cdc800f0283b56c8a1d8a41a7d8",
+        "b966e025732097b7804f7b1b02b049a9aee5de235399c66fedb1fbd8318d0fb7",
+        "f37f7013905f1f4632d7ee48f8dcbba2312863c15437de1d704634b829ca9026",
+        "f3c4ba9cf83450536588f9bb42f265dedab7f7330b0b8f1060863ed5b370d3a7",
+        "78bbdf330ab7df473fe08843b75db5b02ac3b180fd997a35a7db87129a89f275",
+        "8be0b359cdc79bd27e6ae80a44c6e314f25d9628010c7e8a116c65edae737321",
+        "a2e307cf69a10b2a1d5cca1d1a9521b6ddb18c19c4bdf2966d197c4331b98a83",
+        "2840741d2cad2cfd09876680df9cdf63436af42bb5e8b61ea366884b1d501717",
+        "7885a661f527c154f504f9a9e554078756850af217bf21662f266663ec04b965",
+        "d86830772b0b404c8a153c6ec16a9550c2d6e8f72722570008a90a73a0f358b6",
+        "92d00a38696998c32c3ff4f304485d050f28794183631d47ee82e957b04cbaa1",
+        "3be7b9147d672dd16467bdae2e624402cbdd40119e55ce437cc50830cb10d456",
+        "372a2ed40b758d6082effd4a5c67dd581dd4645141378e0210b372f75ba260e0",
+        "e2d590e87a489d6ab9f8957a5739dc2e256ec8f2881e4eadfeded3155f48d015",
+        "17675a1c483bc2c7dccc50da397e36f8352ca94326fb82dec753d1ed39bd34f0",
+        "3d452b6dc447c2b0f49831b7889a7b348a32cbc20732b5fd6ca945e5bc895a8d",
+        "0376d5bf605df08a2c7aae0a3f15bf9f17bd37eb3823c892aceee20553261c4a",
+        "856fb0eda92e7a4dcd249f32012c66e8693921f7bc1ac542534e03cd50c78a18",
+        "8a44c9d31c9f9b090a754b7b071f2c9d3438ba774193103c200d8db8305db1d0",
+        "c76a243e1ccb905d560f013e218cea68c28aa9bd64c2d48705a7fa13368e4b31",
+        "4cc9cfefc0238c71d564006353546d94b9ea2f20146046b82265d19a774dbe1e"
+      ]
+    },
+    {
+      "name": "torchvision-0.24.1+cu126-cp311-cp311-win_amd64.whl",
+      "bytes": 8526527,
+      "sha256": "c855a39415d8a217cf6c488bcd29735ceefe33e49cb8afe6ebda44e6e30c106d",
+      "urls": [
+        "https://download.pytorch.org/whl/cu126/torchvision-0.24.1%2Bcu126-cp311-cp311-win_amd64.whl",
+        "https://download-r2.pytorch.org/whl/cu126/torchvision-0.24.1%2Bcu126-cp311-cp311-win_amd64.whl"
+      ]
+    },
+    {
+      "name": "tqdm-4.70.2-py3-none-any.whl",
+      "bytes": 80326,
+      "sha256": "5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e",
+      "urls": [
+        "https://files.pythonhosted.org/packages/62/3b/1be88874b4a3ba59026e1eb28bf3a1e9b56641162e86cbfd38baeb3282d9/tqdm-4.70.2-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "transformers-4.57.6-py3-none-any.whl",
+      "bytes": 11993498,
+      "sha256": "4c9e9de11333ddfe5114bc872c9f370509198acf0b87a832a0ab9458e2bd0550",
+      "urls": [
+        "https://files.pythonhosted.org/packages/03/b8/e484ef633af3887baeeb4b6ad12743363af7cce68ae51e938e00aaa0529d/transformers-4.57.6-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "typing_extensions-4.16.0-py3-none-any.whl",
+      "bytes": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "urls": [
+        "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "urllib3-2.8.1-py3-none-any.whl",
+      "bytes": 137362,
+      "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+      "urls": [
+        "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "wheel-0.48.0-py3-none-any.whl",
+      "bytes": 33320,
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "urls": [
+        "https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl"
+      ]
+    }
+  ],
+  "python": {
+    "name": "python.3.11.9.nupkg",
+    "bytes": 17478009,
+    "sha256": "9283876d58c017e0e846f95b490da3bca0fc0a6ee1134b2870677cfb7eec3c67",
+    "urls": [
+      "https://api.nuget.org/v3-flatcontainer/python/3.11.9/python.3.11.9.nupkg",
+      "https://globalcdn.nuget.org/packages/python.3.11.9.nupkg"
+    ]
+  },
+  "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "model": [
+    {
+      "name": "chat_template.json",
+      "bytes": 5499,
+      "sha256": "5c72a170d2a4a1a3bc5adad2e689ae28138a9700e5b8c96c0266331e86c0acce",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/chat_template.json",
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/chat_template.json"
+      ]
+    },
+    {
+      "name": "config.json",
+      "bytes": 1474,
+      "sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/config.json",
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/config.json"
+      ]
+    },
+    {
+      "name": "generation_config.json",
+      "bytes": 269,
+      "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/generation_config.json",
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/generation_config.json"
+      ]
+    },
+    {
+      "name": "merges.txt",
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/merges.txt",
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/merges.txt"
+      ]
+    },
+    {
+      "name": "model-00001-of-00004.safetensors",
+      "bytes": 4902275944,
+      "sha256": "d5d0aef0eb170fc7453a296c43c0849a56f510555d3588e4fd662bb35490aefa",
+      "urls": [
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/model-00001-of-00004.safetensors",
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/model-00001-of-00004.safetensors"
+      ],
+      "blocks": [
+        "dc9e98148b797ef27b51af89c97e83135892d10a5d21bc4150e072d92112e579",
+        "6807b3cd948406478404a39a9fb4df306b834be67d4544140d941ba3c6ef54bb",
+        "814ea90d7bfe87611183831e4f27d24322ac0013f9a9426d41a8d56a43da4ae2",
+        "f81434b98ed4517cf6b68d090b0f0a41a5974e06f253f31a4917aec95360f371",
+        "ee08e2e303d3e0079df8005dfbafba427fb5c3c79e998376c2587173fd3f7b64",
+        "488ecf413b867d9f036efab1dfc3ee97aa38ce9f38dc7985c227e03764b903c1",
+        "3ca196ca9845d1c1dc8181884077126b6016c8d5dc7e635db011a493598b4e01",
+        "b7fc6cf0299efcf83e572584039f9983a5975aafad0ae640feac25ea3b7b983b",
+        "399289642175e59c6f7e68e5a379d152409253160318a82e1fb5cb4b00f0f17a",
+        "331aaf7ecbbc9949146e1ae8ceba19a26295685da311f6ce1658375932e19dba",
+        "01b10dce58b3285ec6cefa0ff91e9b9f60a9a2549d54ac82f9505876e72c8998",
+        "6acbc1fcb41ec11593746b692c4646d20916c6014684a84a4a604850f9dc7b8c",
+        "85284ceaeff9fcd51f7f37bac6e3ae38cb508952cbe7ece5e60aa9978e6e969a",
+        "06ed503ae4d8b8e712a58b170f1a6ed6d220d947f1119468cc7bea4047b983ff",
+        "913b97f4e9cdebb2a3456212951bc23d24ce1f605ac157d690049f79e628cb9f",
+        "2d67af01884d0016abe6fac3f64417266f2a0fcd7344ddca66114bf1ed5a83eb",
+        "aa2cdac0ee961d5652efcf1d4889309979b737c030d6b6a0aa2d040bffd31164",
+        "d934d1313f77be2872ab4a18bd52fe7712fb8193dcbdc96d133713f4faf97027",
+        "a7c3cff06d2649f4b1348f9438b822acfce301edd6050835d03fbeea59271ec7",
+        "5578e77739d38dbda8972f6405b69609974efff3e8ec35a406b3c902ef3aa2d5",
+        "00b6bc9e7992e5398aa8b5ec08524b7f2b8bb33a31ee366c9dd7461ca0fdf355",
+        "164418d2b426b9e48b9b8d7970e837414c957d37c5a2485e0c240fcab74cf564",
+        "da3774d5d0deaec9d8b122e33d5d2ff07a043419cae237c3998afc5f71ccd9ae",
+        "881066abbf6c2e814696bb3dba1c296acf8aa31ca926b3af629ff3d61a2a4928",
+        "3a1e30db1c050d70850b796f217c6210169e847a3e5f3022d5684bf5738fc1bf",
+        "51aa2faffff1594d0177e845d1466dfade9b344363e83039e13a844637f18fd5",
+        "99c718b6c92968d6d3a4537552f0440b9db42051a222b53660653b437c3ff2e1",
+        "8fd8ea1780339bcaea3b0615ef6eabb28d6d660ca1b239ce04c321f349a594cf",
+        "051d1ddf795f8b3b775817161741eac6040b5a0018b689c8466ee924f4325b7d",
+        "bec3cd9191d93284082dfd9bc8bfcfb4610d10cf10fdfe7d09e3b6f1c83486e1",
+        "adba49b4c51616ac6c09ce84b3c6fbf4efac0f4d0c0b7cd2fd9332124fca5842",
+        "8a5421be53ef9f98a3ddaef537ee5a8a8b5f13f3979641dfb70a7efd49eb1a2f",
+        "13eb20f9b74ea0e1ca145ab3d8b420121380e6479c92f2a62e1a016985126885",
+        "4372e6067a02611b0b9fb93097f1995299984a1306edd50858721e7dc3aefb49",
+        "8453e1a85eb8635abda4edb81f9f95d798dfa43617f7f553280fce25c2f498a2",
+        "6541089a9fac378828acac8bd1069d1b310adade859803e9e87c51d4758a2952",
+        "78d4da4b20870825a5d286147c903ce694f6ed3b4f05df7ee75dae9cf0bcc5de",
+        "774282e060cec3fc45cb86c1be3aba0a1b2418d45764ae7e4fbf1ef020a693c2",
+        "8c585dfa538d69de98c06b48eb4eda5770825d87b866aada2bd8abb46273392d",
+        "90d3bf8e4ed2bd7ccbd78ebcf3c611bea2510e9a23823998c04fc394884d145c",
+        "196134f04951d9546a6b012a6d70759111c1b857d848e9ff8361ccc4c79fef19",
+        "be751c7f0ee0a04511322f39fdd35b7f35cd605728c88b966fd34d30055fca9b",
+        "70825437090071525ab42de415d361eacf71d5612e21289451519618d5690d54",
+        "d3ce2efcff435b489ebfa51a500c7ebda33c4160b9109d9226a22ff6295f3252",
+        "ee5868d3755ec8de1dd2ab78883997cf34f22cdde6cc815fc79ed52dcff338ad",
+        "3c9c5d3438deb429a582a4bdf05ec0b5f76a93c7bcf22d42b72e62db5849a673",
+        "e0fdcfed5f9f7f9e3ac3056f7a965fb6d49d68cdc44036a2bc53cd7a16cc6478",
+        "6776a7a70415df3c83869bf83eb8de851797b5ea8a102fa4580da0cd8fb88178",
+        "6de1e5060a680e5a1c289b4c3f3823f4b2f5e35dd89e6d7eea7f81f42c22beed",
+        "17764244a309bcb2a238280e9ea627f3c74b3b33a011267225e890bc559a5712",
+        "472d6b9f3fdb7f1c8caf8f9019777640a64926a471ce14c0c353a58f5c172e27",
+        "7cea166545cfc0aa8d48baf6f6ebad49418eb650e710743ee2dc439c138faec0",
+        "e20cdc8c472db83dc64d4948445b589fa0bf411d4de99ea461145aba69855c15",
+        "ea42b43386565677a39c912fa20dc5ab9bb8e6593121fdc0b87948f5becb15c1",
+        "e236a66c323e01321d6cf9c829e8000213f43d39f27e526fad97948d826954f9",
+        "13f52ef5efef57c1de0b1dceb84f0d26c69952eba218bbd3c40a287ddb7d05ac",
+        "f0c05903489c424afa3e677e672a99eb19a9fb7bee730ec86c30113b90946ec7",
+        "95deb98af0a38fac12a609ef7d65ccf70aed8b7d91229e64f6fd092ab45fde3f",
+        "11bec26ca180a31819397c9f880a704a8d66b6005f6994c8d93041659ff7aba5",
+        "14ca2a838708676f481c3dd74b5924b7b590e795fa1457cf9babc21fa8613e0a",
+        "017de4d86d9ce2d382b88d270519c49c557d055fc35ab65db0933fc8ee7b5c67",
+        "0cd8458da2a1754776188045c2462005582b30c3a68e0d28f33afc3b9fc669e8",
+        "50cc75ba3f10162972a1383fa9a3cf84ff875ea0790dc3403fb74e29fc533616",
+        "ffa637899155b905e464d9d5666315dc76374acb617f57aaaac991520714837a",
+        "3cd8f888374d9800acde8cd56c5b91eabdc062a42eda9f7f0ed8db095046f678",
+        "9fe7af62e3971a7358e69216c22c5661c26070fc4de1a361af0746dece2a2c0b",
+        "a8169d5625fcddbc9418899fe9ba010c4b7c257c3b6246f435a0cdaf991a0cde",
+        "b49953446f88c6468bf72b8301a8c0b5909358d87b1d643dfa1955f52d15b9fc",
+        "0659fc25c65c6bad671a96f0ab023738ccdbb076b692f5a00aa5b454b99afe47",
+        "8ffcb7075899fca5dd016b6a4e8fa424c93afdf5d250086ba67c1e63d1bff796",
+        "bd9004359cc9997f25ed966047ebda96d5cac7f7ffcc98a957e64c863a6adfa3",
+        "8479b6763c492e5587d650a5bbe54e55da01a04e87a461359dc5976f9463ebaf",
+        "e5cc82b98b481f12f33fb0a36169053a2bffd39e54f709678b2905c1d45f6f86",
+        "c7c12d4eeaa655595a0cecba9439f53a632531550059af68ecc27ad85cbb4968",
+        "9ef0103f4bcecefc0f8b701282b828dbde5fb350f56754a72a7703dd0c2380c0",
+        "ad4662933fbd43e6ec8d4a18617712831813aa0e6e3007cfcb03b3df2b248982",
+        "8d89cd69d22b6be0706c026f0194f8320073dc0b7960802fdc75861ff7787776",
+        "dc5848950a5cdcd6ecbff53557793e2577efa992be54224e9f6d36d176665f2b",
+        "08949e7a7d37ce902d2e19e4c24393c3c629f136bdd9c6b3d303ba2008f1f9d1",
+        "06c234d9d23a531fc1f5da6489fdda80157403ba70363c8b99babd81c9611638",
+        "9a395d096b94d6da6fcba695ed8f0cbb65f7e6a7e680a0e8ef3e3b255ee30291",
+        "a0f19e74a7fcad7cf2049e54120f8c94b56df518514081c984fe06257541c211",
+        "b7cbfaf892d92562374d293df371e1c96b9529a1cfcd2036f117f884885d4528",
+        "6d429de8e09f3f6f87a16459ae9548ef20654ddb853a4568b2b0687bb4c303b2",
+        "90b901ec599612c6419a7a0e82a57e3eb9c2e03c51ce8464c75d7224f7aa4a66",
+        "d50d6d9def3e6458712c75bbad468f7566d0883b28e703619ea320b918da1e4d",
+        "0e85fc007fb3f453be3ccb133324d3bdb5c2aa44894739ed03b447dc15b1c37c",
+        "fbc235d2e10b0056a433ad2e333ec94fdec2fea5e2a6cbd50e5c2de7f68b3f7a",
+        "99129e7ef0c1d074e63f92c51ba566bdec0d04e3d041a000f9a2181562057d44",
+        "ff7438ad033589c097dc025785d7339ec6474d25af7b888fd6f80c487a1bcae8",
+        "e6aa0a05a612c89dfe8cd4159aa5baeb6f67cec3f609842e15952e28047e0839",
+        "af7107a3ca5bf8794f31ef33039f63896c83fef2062b1b6335a9556b3ae362bf",
+        "7da9c43c69e680e7dd0ac3adcf6d907693ee9d57ee40932dcf7ec180ec915fcc",
+        "145ec8250acb570acca20b97d0dfdc5ec28b2c0349394bf9325ae39127a904f6",
+        "d5b9b1e0fe99454a89d469977a414376254581b6a6fed95efd822513dc3c3c9c",
+        "ddbbfc28adf0d9c85f086983a98bfd986f1f28dc09f6dc470acb1cec5783195e",
+        "e65597897624418ec40e5e829fc3c33d164a021cf1a0bdda14bb097fe2a389d0",
+        "8e71fa45363d6fcd3c04edc5570d0e5cd9de6a38f8448cf221883d64bd774143",
+        "a769c47174e85416e24aecdff4ad120b691493fa20a05cbc70b0c0082cb1c0d7",
+        "884170d4f027096d62cfea465a6dd8c19205f9a06e157c142aa48d049617cea0",
+        "2944c692af82672192d408f4f9cd5b8f4e40baca0498da604ddee8b79e8fbdc8",
+        "83a4e16a2e937899f89f2d13de60ec8aa350290a31c2fb04138d0003fefef58a",
+        "8e827864260d3afe28c9ff3cd39333394e6f9de55c68273129bf2c95a3bfe975",
+        "72ad2efc58843debb934a18cf2dcecf0297abfc41cb73e56e53fb9949e20c14b",
+        "f3e20f897cc7264e6a79ff8109d5a1137218e5bad45728c892f0891c07b0eee2",
+        "2973620fd4f65cc085969b2966d6f3a2b6ed81ca2e49ba442564a06f2d0486ad",
+        "04e982bec6e079f2a44420ac4657bdc7b4b908ce2337e749013164a6be59a38a",
+        "9893948aa147d11743764c812764c2a9566ec292dc0be76a6293b40ccf5a99ee",
+        "7a9df836b1bf1253365a4b82b8e9aa6e22b56ad45b96ccbabc40f03770224eae",
+        "0303177a12c1372deae6bfc2a306be3d550716681537d3ca7c6ee5c6f13e5314",
+        "b1197d71af41800fe7f114e5e13fba4fff39afec2226d66bc77d6257a1ee7d06",
+        "cc3c307d2dda9e54995a55817a4614ca49811ee12ee94452f045431bb85d2218",
+        "929e1b4d45b56b512e8be61ed2dd25e27e29d2a5e1023dec19c316e7c3d22af2",
+        "ed89443e90b19d98a6f280fd41e2e8ed7daedd81f725b098c4bebab0acdc308d",
+        "4cb750fe792282d4177e9d886497857c647b6df1b2aa85fd70cff0778bcecfd7",
+        "a236e3f68886cfac50576f0e2d58cd5512f3b10fe5f89bd0f35d936d675191db",
+        "2b49c70b219200e79d43eea548d64fba56035a0e9ef9e782c58ebe0a3f082853",
+        "8ae4887622a30c7bc3e32659c4154c05d596c65b729d99066c3ffe1f9c9a8625",
+        "5837e3a97ed2d2fbcb0187ef4a9d9ebec1537dd198a461c23da3ddb0c8efcf92",
+        "d4ed966cf9cad17885f61daebe23be87250ec9f3736c2beab530ef7fbd7854af",
+        "0e007cb365ad4e8b867038607ad1c0b2981f0e00d84c9f64e38f21ebfdd0524f",
+        "5c8ee252f396477c965848c2d1a60460cdee901d7686bcf207c1d725891a8dac",
+        "6884f55c5963ca03dc8c22d68aa5307c50dd31a247aee8a0d7bd1483f7d04524",
+        "66e181eb93d698c6704221ed922e963168a47e2e896bcbb85a467d023b897129",
+        "bb01158fcea0bba9c982355edbbedf25b02393ba6b93095e6665f31f4879fb92",
+        "e144afe80e453c5127890e3c39993cd64caf2239506a3c76c9a02ca3498407f8",
+        "4cf6e5767f300453facd1e917e700851ff361061e917e4c70a2ab0e8215d2e78",
+        "0e839b950e81e67079f35216325d45a839cefd01b488d098773b1a62764fb2f0",
+        "5f84ecfd868823764776a1dfb455cfff4d7be87a13512960887f8ca44cc0fddb",
+        "82bfe8a68ffb1b699fb735080c233fd030485db721f934fe798fa8d44df8af4c",
+        "f1c6e3f5e63ab424e1c4d933f1ceffaba97f0accd3feb227c69d8f76dd92db8f",
+        "3555b584421b0b92d2a2844c2dd37ddda4ca4579ae35ca00a881a57ee51a1688",
+        "4a4d2abf6b62a4ce2c7d5f2feca6807fbb12084caed0cf99a9133b4cb492cc56",
+        "ef79ccd27b61a7ffa19d772ecf5f2368bfaf128f5ece16becfe4b9194462f69c",
+        "5d1ecfe166a1240cc250fa1f3fdf13e9153e8b7a6300ca57c5113ab2ebb8c7de",
+        "a59633ee20a0c06c366cce6bc4b32786c7abbbd6cd90e61e201585d8c50903ac",
+        "6f598c9170c9ba5b8df4a903067b3ec28aa822e90c3d6d4275cbe8708b60230e",
+        "c90d308ccdccc7a4346c7dea7b8e374612176dce436ce974c7acb5edf54d6671",
+        "bf61886e667bd5d1c9a8f2378ab5f0fc3453d94e772ae276a5377ed6c2744578",
+        "2ffc2c950455a48a15ff6843d41fa8d338eabd04b363e207df5ed96c91e202fd",
+        "7b79f5e8c4beb25d5742bade4ab9d1ea3eb7b11e5e46451d61cb969651afadff",
+        "e87a3989740381a0997a6cda25c3917795c4df2f8ec923adecd3668632c28842",
+        "bb86b9f445d5e7aea95d519e0ead2b4edaa0e840625121e61deb08970ebfa4db",
+        "7365d3be269b4b88111019b956495f769fc52cf9480c0415d7fe3110647c9023",
+        "0e66f1d5859e555353125322eed2fc297f0eb4995b2ba81beda39f97eaa2e7ed",
+        "08385b3ea038493f3d83ed67183281a105aa09e3c5b5948531543afaf8b8eb2f",
+        "4fe62b262032c17ce707de9832841b54d1eed058a71e9b44a2e85426cf01731e"
+      ]
+    },
+    {
+      "name": "model-00002-of-00004.safetensors",
+      "bytes": 4915962496,
+      "sha256": "8be88fb5501e4d5719a6d4cc212e6a13480330e74f3e8c77daa1a68f199106b5",
+      "urls": [
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/model-00002-of-00004.safetensors",
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/model-00002-of-00004.safetensors"
+      ],
+      "blocks": [
+        "3be77e32fd43bc39913eb8740493a397fb214bf10d823892b6e006c2b5a17f69",
+        "3cd6764d7854b13f6fcd1e772ff2500e75d943edb7970ed9a51c71d422d18e39",
+        "5f8dbcd173a0aba5eb3282665aea58e5b8eae0bbbd4101d0102a6ea0a3552195",
+        "7ec429db04c5c642da4a37ded061aa0b9cfe53332467218be2cbb54d5a225ab2",
+        "559606cb69a724c91f9bda096e0afad242239d124f8f6b7298a21659e02c7014",
+        "3c54449aadb82512710bfa1c119bf92150ce26c665f2adac5d2faed8357709e1",
+        "d26fcf97a2f526205b80fb013e70fc88ae5d4e87979d5c66658f0c5c09fe4c9d",
+        "2e40393fd7bcb0913aa11265ed5f261c81cc39de0889d8678c6b75483c5b95e3",
+        "30ef9c3ddad6284df4cba966438994b62b9e2cce1940d3e45367469d80d71f7d",
+        "081a01a670f8beeb87a4d5cfc95873f976ddbfed78134ffc763147f39ab17311",
+        "de21d30ecdf35f2a365d340f6d0cc69efb7be522840b084ced727ec82079abd1",
+        "f377793d556c4034a449853652fdb27e0c34c2bd2dbd3f2ebcc541421679d2a6",
+        "1133e2e0067a30f2cb480789578c41e5525451e55f755b6f1969d4fd3afecf15",
+        "9f60282a0650885fa54d8ae0825321e910268f38746f636b2bc047bc174aae40",
+        "d939e08ab0b8884d2e653a718676e073308b1fd4a9ed2a6233e92941e98a244b",
+        "387b9104386989e7397b733989f5199d40b1378542abfd10ddd841a6b37499ed",
+        "61e6518126289c1b2c0ee35cc60be89e2693ffe958524eaa06eebab4fb2435e1",
+        "3e4be9d09c503a3a28f8384c9e0f458b964ad3249c92366bce794d077eeaa8a2",
+        "0ceab619f625fa0ee202e6f16346df2cfc02a7c43e6ed4f1a553f33ae91953bb",
+        "5537200deea63226791f4fe807159e40b5bd5f0a028a6645575c8c7d66a97d2f",
+        "8bf7bd7d0b75d623e686b01c26020ffa1e0451ec36de731c8f1f7389c9f31d3c",
+        "e8d15c773648795a51aa6b7c076cea8c3ec8b8ffee2e70314ca83fe64483f6a5",
+        "e1a45d2c5b36cbd51adc2275bcb0fb05d9030dc9caf06556b48ee40f24a0aa8b",
+        "4093f82b38a339b5296b340dd62a128d7435c78947c68017d71d89a2cbe256ed",
+        "f6918905c8d502b3c2ee352b8dbde990e100150aaecd0cb223a8ce402904d391",
+        "dd50f7425cd5f78835246fc7f8835998b00527d2cc6b159373c19c6363c255b9",
+        "1c9a1a83913f1bc080e82b130e4169dd57f8f4eacf64d5a560c936b9d9d2be6a",
+        "240916aabaa3394942e1a4ee8a45be11ad1cfb22dc2e538cdae494f0d40676e8",
+        "3493fa95f18c86544ac691e6c6163274916e211c2252b07160c6eb279ecb4609",
+        "b742c38c66be5172479ae55a7967da51565b233dbcfbc8130e9f3fe1440a9da5",
+        "fb1069fd887b0cf8b6e401fd0892ae84ab6c30d806d84fe8b08fe4a50aad0d7c",
+        "7e3c38d6bcda252c5e9bdc91bced6d2c524103707f59294bda43ee2a13078b48",
+        "8f1f3bff809bcdbab9fa803c3dffc3e6ba1a6bb77b49d324d22798756721f235",
+        "21f10cb05d9743edafcfb620baa38f0e80b2c878ea44d09937486d6989659d05",
+        "45f06dfbef111ba4f50e684169289355029084b0e07786a313373fa4a0abf385",
+        "ecf2e2e899737037657793871106f622da3c7686b3dade19e27d9b682909b207",
+        "0f9d31cb3ee7718e8f2992c7f6983e2b586ee213da995b4bb33898515e9d57e9",
+        "eadfac29bfdfae9c7182390b3306fb8f0b8111a8840fcfb84e0e92aac1f7eebf",
+        "cd6c9f91e22628465383aef3c84fe463b3d71761a6c796a08260a2763d1b1f71",
+        "6d9d7feb56c8e5a460960274a2fe1dbb9616ae71fb54918a635be9b0170049eb",
+        "3716527d5d7ecf427abff9440b3eb9013d946734690af3a57adbc30c9b3d5e0f",
+        "cd1536c13f9fe2d5cf9b5345dd3ae45bdcf98fbdf61eaa1af1c67ce226b96a95",
+        "fda62f3e6a166fef8fac5c4b493bc8c9884251a6a34e5fd66265886475eb0db4",
+        "9cd1e8293efdb0bb2b489dfdcf18d15561337e083f673f0c02face582f6de4bf",
+        "2cb2820ad670a2776a84039a2f79a994b6a45f8db71b80191b71c518b404a7ee",
+        "ae9ad53c552374ae836b3e36e7acf4ab21351e617fd06d7f63817bd25525944b",
+        "2ca5591f679f02d41bd22883c81c6c29ffe7129bc6a8103a80f9dde254c3b3b6",
+        "bcb91ee6dc8ce3a2c100cd377480e0899fb2b3431f55ee87fae8f8785b077c85",
+        "7535f3ac0e646e297b7b7e37dab3fa706fea2acce00226eef813643906991895",
+        "6a23150bdd7a9cae336dd461bdb78ecd48195647c514cdac54e1133e14c7481a",
+        "ef5524c114d406fa90ceb73a7abaddf016541fb2d88f4cf7ee59a4bc4056266b",
+        "00cc5aa36dc106e11d9a829d8b1f3681fdb1107bb6096c2a438a0c136fab305c",
+        "b82522a99c740af1be1a83aa5f421a5fcf54746c85ca9ee5565b652100b0fe39",
+        "8b57d8260e6f704e674b733370ab0cbbcfb586a8500a606f96fba5dd275280d6",
+        "7d50ef851e3162885230ec9835d70cda309e045eda719d94bf579d3c2d887dc0",
+        "f99d74bae2e38bff8dba38775b53091ab2b263b942d7ee965f2cb17bbd6c749f",
+        "cd0a9bedca302e47dfa19a03993ec9cfa054ab11062c0949fb4f0f6b0f2e2300",
+        "062f97e476609a94b553a2c6f730a5e329ef3feb43ac502793b10b75050d5c28",
+        "6b9c84919d2096a7d956c4bf2470f8a2fbea81cc195c87dec970e23fa79a87db",
+        "8fe67bf3aead9747ae90ef5519be1ac711552ee2f2759f328fc05f9218643ed4",
+        "1e599d862101f3769f535d547e551541b9998cd1ee2d5a694f4e3c1644f86850",
+        "9daf26fd6c9d5eb9b0f18ecda012d9a35040dde1036bd8e26086abb008853e95",
+        "64a3f279372c039b0f6ff3589c20785fbf705d5a2e228a8cf4a04944b8c89caf",
+        "a6b1956e5a189df9e8758828e22aabff8dc8b62fa6fe36a6054f7dc77b9aefd5",
+        "f989adf6b32c0bb70755be009d60db20b1ea1701a0a9f4921b8233380d45f4f6",
+        "1f84dfbecfcb614732b8057ca5411960f5449fe02dc4de2880cd17e7b9be4a28",
+        "2c5e77e4ec0ea99039cd8c68d8669dc759d39ae2660bccd2bfa20e7e9e340451",
+        "5f7427fdd0a9a6b8d95bd5d1dfc89acc0f8568dd1b5af41f2c04e52468556a41",
+        "48a37bfb8077f2c528452e0300e2d34c8af0398366dbb08c3532c41a9a7a50ed",
+        "50abf755fb9b92a30857b087b513dddc8e58fd360252bb7c9c593546b3dda7f4",
+        "5912759d63e5df8fd50863fdf735908b56d43706ff18b1b116f01a3c3bac18e8",
+        "2fca0edca98ad0651ee94864595360e632ea58f8ad72330ab4e193c4e5e08957",
+        "ae471ad24f8a05a79e87252667bce6bafc09ab574e9486798231f6a66296a35a",
+        "01951e42e68e716cae20e274733101a7779f47fd7ac61f17596d520a05d7623e",
+        "c3e50152efccea989fe3673d7345e0bd99dbab8fea69e6376aab7e37d2360ad2",
+        "303916b18393ff0b24f2e430be8e56e29616851c1ccad4e2ef7484f3875b6464",
+        "e45aae28a5591c2ea6773387ad53f6ca297006f4ffe5f70bf03faaaa2342423c",
+        "8a553a4330bd69e0c7294631ed2a0ddad46e11d3237cb774e67b2f9fb77bb19e",
+        "2510d3ea1552b73a2d16ee6ce5fe7faf98f6aceba648c1a47c55f8f6ec4fd510",
+        "ec7d37c011559269474075d9f8690c0bd88efd0a7578c8aeb0811369ace61f34",
+        "fd7bb78913035f54b14b0e78c6a0b3e1a0766066aebdbe34c96add04889b4e65",
+        "18fd54e1622e115c80d26c9cbbf5778dac2d8eee4f90933a293ccee05bf4842e",
+        "b91d1973fb5c78a553b32cd3abfbcddf2cc0a4838ef8b5707347d53763ca2fd2",
+        "0d6b07d29f1f46768bb1d7db6639d4321b6fcb1ff8be32a7786970f9df0ff773",
+        "9fe555eec72ec69cb36f149d7e11d5872c0b9cdaa8736fbd0d2442e5a271e127",
+        "17d4d31c48722eb512d038c883f9ba02b329e001fb2a9b114ebd2d525baffb11",
+        "f8b80245097a06e9be29276edc73731586868c27ee2b19f357092fb8dde1d562",
+        "4b76dae2dd6118d51dc3e403918a26fe942556e1cf9c5930c734f3a029e86a9c",
+        "b1eb9cc321989eb480c3fe078a19c147345be44e53bebcd25975b857110a4a7b",
+        "0431106f0d866a926496a8c6e667224219f617352d345e6162485570675f10a5",
+        "4ae03f5db780041c739874b69fb39ac99b0b3d7c623aa709b07e5f2cf26dc2e6",
+        "d4cd812c995d1dd88d1106c406a997064be9a04db429251581a448965f35faf5",
+        "902d438509c052b45ec21ae62d790c6e101c8477ece1d6ba5862408f9efff992",
+        "1146e2f956e6bddb88f9cc0930bf3ac9f7600de23d543201b7d77c994d3f48c0",
+        "f001d001155d6eddda2cb18bba4afb7548d172e435778dc9cf82d7963a6fcedf",
+        "c2345d5b8c2f1a9c41c88bb1a5f019e11c33fe38d57ec6f67ea70bb85ce74e9c",
+        "44d63494d5537a1fb781711e45a1719cbc5baaa43b9f27e3bd891fe6ac73c859",
+        "7d943d925a36627fa6403f6f2459170b716806fbc7ab1c610780787158b2a15c",
+        "f65e490b5b632332817be93e18d3fc58c44f6ee1479c9fac242dc391cb94dae7",
+        "441f082224e905242bad9e7379098a57e1418321de417bb55d4ed1c8647b1980",
+        "c8f0e400c3944e8c194010cd97021f87d01c09e88c16b618cffb0acb1261ef78",
+        "80cab455d43513bbc9676a19c1964751961acbae1f9d4379f41120a77b207d80",
+        "0559e5cd0ef9505e58a66485665fa568bd8e4d07d79acc5f5590d6086ae9aaa5",
+        "c9786f809c6eb73c75c98a51ff3bdd88af802cd74066c80453bd144b8bc63cd7",
+        "533be097f6b5b0a3e45bf348413655b5ce389620a9662ebbae4a849fb4b5e070",
+        "10f035ec5a5fb4fb0afa2c53a5d6f73806939948799d8605c447c3c5d684a935",
+        "4e8313a8e96e4adda32a2ef7adb2d7cb48c3b3ea8b4b292d84e375cd2ea70e0e",
+        "1e1448ca97ba0a96957a7fef1ae39f54faa90fc38721b848e20273d48d0f4e5c",
+        "77c63fbe731280e853b4943d1ebea374f4506858298d84f9ab624301e201c3f7",
+        "55c970b44d072158e95292994834c50ff443d4fb54b752f79ce18a45a7ef7ffd",
+        "1c958300cc0b249d867c57de3b5309a71191ba8976a3f1ff2e2c68202af4ed35",
+        "6605bdcb4ff81f26e6bc0c6cfb8c5780c6b0c7df9e6b21b7063483491c33df8b",
+        "5f3a5105bdf553af39c49f24ed4ddae9a45a62a830546baf4c4048d73451489f",
+        "4446eeb2fd6d10ff17e6022761c8b4a629514154ba54de85cb786f4930eb272a",
+        "3ede7939befa7bf428750b740051e6b20c5006680ce07052e4b8d49d313c53e3",
+        "6db5a8b0c3fe293edbda4c0ab96152282351aed37976a110ba8e34063ed6a227",
+        "a3284a17654f6f664226e05bbbe8e5643d00b921325478e66f3d2c36e50dccab",
+        "e161aee34c6623dd29c6db692ec11ef0d7d21d8bcad69af44adaa69cd1a30943",
+        "14f2e556fdf183712a7d7e18dad6bea61c1f66a7f4e420a3e789496ee49f9f51",
+        "863c96d5e0577aa1c3f6f6cc2b8357cc3f701829914e3f5ab8d3f302283a5928",
+        "921399f89c1bb4085a67aaaa287555e00f3dc037dae6ef0b9871e2187bf3cced",
+        "7b75225dfa45af1a4f8c99be543ad677aec5e109c0b56425361b0ce079ca7afd",
+        "e8b5a06bc22a806a09ee896b894d88e255e4ffd0b4bc2b4193f759352da973ba",
+        "2b40d3e73d1d93f6a685cc4e69b47629d68a5a5a0bc6c50dacbffcd707061c41",
+        "32dd63f6c4471021f7953b3751700938d7411ae39a8cdd17a90a9cfe49d45d3a",
+        "1b2e9a004aba564adec0c6436f8fed8fd1fd20493bef0703bfa46b622224fa56",
+        "2229af40d0aa88bd3e8030b47bded826963871604cfbe3aa3e741ebeaec5f134",
+        "7359272deaf944eadb3acd4634d84a936aaad0d9b593ca09b2f46b290426eb5d",
+        "f3eea7542df0589b76f31b94dc1d03b0a8a0ff259d117732d6f6a5e5a0f6eba6",
+        "fe9833d4553170d6c6d5e114562f90945c796b9396e9f8bc2835a109181d2924",
+        "7f431d2ec1f8d5f43780d3491855e066f86ae8d045f12b5152008bee4b73f63a",
+        "7f7c5193614185e6cda613e6202199c78cb7350af72e8b5d2eeee8ae47b06944",
+        "8c93f15d5f4f692ac2dce753bc20c4decf62f3805fd7a852e567fbf4d04d76ea",
+        "52afc193210b7763c535330821d2d8ece4f98b30cf8760c3440ab8b2994801a4",
+        "06e4faf342e8893ba288e3ecc07ae0085d0fd62cb1875c2a916fde41014eb228",
+        "8f6f55287f944d9d8666ffb3209b7a6bd9fe1d3c5316469c8044e4fd912f5365",
+        "5c293ddb68e0fe7c924fe4d032da4a1baeb2f69e7ffae927a92560c72bc4e816",
+        "42be25c84698dbaa2d066757771d9844d553fc0e9e61dce09bf7a5938013504a",
+        "70b8c36cd951941a5850796955de2e37e6842e65521387ea6f26ae88a633263b",
+        "b550deedb1f1c335ea50eb725198a83def165c0e812befa0c046dca37acf07cf",
+        "feac6a313e90fc35151a4582da7b49574b845507028eddb57198bc0316cff2b5",
+        "d19295f90cd7320ee51dd0b8e98aac372a9af1026aac1c2f1b2d495f2d141bd5",
+        "aaab3f233cef16c8efbc05547fedc9ce2213f0fbd7942615129e92c023db0bc3",
+        "0d160490b4d07a88cb3f00a7efd8fbc42bdfbf424fdde4946ab97b0a1e156add",
+        "994f5cade268c3f00d106ba5be56d1bfc9e65c357dadce09c9a6076ec5546a57",
+        "dfbf85ba31f87e3ff398909fc5f5512e069d972750e9b9aebce4539bad7fdcf0",
+        "82f35845490289caa3d7a9f35ec5579541fb072a9e86c796a13b5f45a9589853"
+      ]
+    },
+    {
+      "name": "model-00003-of-00004.safetensors",
+      "bytes": 4999831048,
+      "sha256": "83de00eafe6e0d57ccd009dbcf71c9974d74df2f016c27afb7e95aafd16b2192",
+      "urls": [
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/model-00003-of-00004.safetensors",
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/model-00003-of-00004.safetensors"
+      ],
+      "blocks": [
+        "f29ba84f4ee43061a7e8d4a3829ea440f90757982d7db880e0da1898001b0c08",
+        "6c832275c056293ef023c6ab187801196311ae4d402f9e86fe6baab048965f3f",
+        "ecbe27f4f4686dad8d494c219bd5d4392c0e78e1f9b023433eda05a1b4283511",
+        "bd2ab7bc7b0d5716de1be4e6bbcd16bb3bb58c1245a46698e09e589375b35644",
+        "c27135df3b0be11f2ca0c692cfd480a28f2c9e8724b84bc9c88996a8f3f1c8ec",
+        "71113fd3083e53445881afdc9f4a2497fcfc79437f68414ee0347061f1e87fb6",
+        "a14e9afcaa5114ffcf54f67fff7f18128bc78bb2176921418489b4adb052e02b",
+        "00e5857c74ac2cdfbdc066671a929688d0f28283a476b39b62adf0993c0aaed0",
+        "9690a22a0f35943d6944cf16e6fdfc65973cc04c255328ff1cd1c6e1da500cea",
+        "0fe346467a0f91e4f0ad6b4ce58ead5513832f9958ed9c5f8c7ff4d90c9c609b",
+        "b2e216e5a58b4d22fc730ad3fa0f90d558389791cc77bd6203e24872c68bf37e",
+        "78c2133eefbfa90340cc8fcfe27de868124bb194f440a7223119c11fddf5c9fd",
+        "ee45d357f0073912efab77358fd40a8e7d33f1a05244ef7bb88058e982aede47",
+        "e591e0d41e40919c7171161b0b875ec591b3bf9b9c92bc4510ed32b4d80ae5f8",
+        "228c4327d2c7b7ba9b57450abd804e5708b1987cd1f029926d0683b7ebfaaea7",
+        "f4dbc619fc71f9f9e589dbc08342992c89fa9c57d1d0104aecaf586af5526bd1",
+        "e618c6ff1542b477f87339612b977d95b34e57a575cb7f630373f3a29c88137e",
+        "a35cf449d6704fbbde3f7b3806ee58523257957773036b4e397baf69d5e97a4b",
+        "6e3ed18a7f748274477cd3c8c12328cacb51ff6606a0660abb0ad2c2d2186651",
+        "c9d8f31f0e73881f980d85035975d784c7d540787c5076fc598bb57148026661",
+        "351d124771044d3072cee9d5807197d16e07a70b7d991a1018150e310d7c6632",
+        "e2e2555c5b7bff81f1a85db27786f8776f22edb824bebf65e28d250c4dabcceb",
+        "bd33b977434bee1802916da229812a9730aaa67067a38300e867311ccbbe7fa7",
+        "3c1c23d5cfa5a45d2e27d5f706487de830a75f7d62e839b95b2ef0893f8496f4",
+        "c5767089c5f6f0e5f396cf0419825db9eec82aa4ad44c8eeecac49bddb50ecd1",
+        "d50612dbcab0de754c042991bb3b0e03852e431e1911750b9f20cb32d0519a33",
+        "4011823ecfee495be152f8c28dfd71dae132663356859635e885ab5c24b5c41a",
+        "b151b74805d07c83079a44c848fcd15c8dd432be71e87a92856931bcc20723ab",
+        "131383ba91c1ceafcebde5033a580fe175e496792979988d713eb36f09d7d86f",
+        "a6c27eff0972eaf8068e80e7a0380c45d6cbd00ae1b27144b41214a8c2758d61",
+        "93e215ed16956ce52c5e16272ec4ba9c23ce3543bf9cb4aa8934214d3b9ca71b",
+        "8c6886b8b3817334e9e790fe36dfc384385c78b21d11a393f61929dcb7329445",
+        "c23cb97040ebf7b66b27457f3dc1dcef464b4e2b7f6b2b3f42b942a1a6ba7e6e",
+        "0ee9dbaa754db7bf2bd309b73ed146244af409925cf8ad8052006e38b1857713",
+        "9f669f42057116e49b5d9af4569b7c3ae4b68c59880e28fe46fd3c7f78115dfe",
+        "fa9042cb7b55663f9085208c674af3d3445f67932b31e5f59665eba4de5b57b7",
+        "d9827110453067d858870e25be2f2f284d452c49753e2e3000aa6e1a126e0194",
+        "029ef8d2d27d57a57d7a9b045d0dd0793c10a76127aee3e889a9efb7b2e8c71b",
+        "8c0127f52b4cdfbc2e33ed2c91f052906883b37901ba207d38c4313e03bade1d",
+        "86e74c8e5becf459c3d291fa9ee40d5837f5665747fec92354b1d9c39d925ef8",
+        "ab4ae0e63d5d721497df579a7b195527cda52b053c386572978972620994183c",
+        "bbd35fe4de476039c87655bcfa9119987d3d84912a925323de448c90443adabf",
+        "ddf5d2abf2ec52a05a26c84a2f7aa29d516774532e504f4bc62a57f95f7bcb73",
+        "9144123ac8d15b0f4dd1ee3b8238ad930aefc78c8eca3970098a21f8977994d7",
+        "54589f388e3d471196dcf69577a2b271aaa0c0b42562664c122bdf29948dd6a2",
+        "7366ad112a48f7e403baf091013a3ff53746ef4ff904a8ede69be3de75cdafc2",
+        "89b424891900af51017475db2398ed8cd86e5906c3f1c1a25fd505f337b020ff",
+        "ef0cc23ab48185745bf7e229b340fecfe1c3802da86c04ad722321db6819a819",
+        "a0f76861bb8eda55cc2a6eb44a097752b5684d7cb5965eb6c63a57ced6cb921a",
+        "8af78edc1eac9b792b2fd72b0d9b10727ef3230f404d12b839e92253476fd960",
+        "8e4b4e380e7b8cac8c1c1d4cb389a6c7a211b9591f598183a469b863df0bdd21",
+        "c1f579cfea81e625f6bb00a2dbcdbf8f39ec483707f754d2aa10399f9e64108e",
+        "71d8b8b5469dede0f856e697bd36c53b120f437d8f3e227ce2235a9e7e81371e",
+        "5999769fd65536d77da5a056a2bd4ac1becb765e1ebd3fbdc4a208f5922bcd87",
+        "b6df00721f868735b81469806fccd3190c5c7dd97988c52e7f84939b20f46356",
+        "a9a331b28cf05152f3de3024d372708a0e399b559909b409c651d8099cc86865",
+        "f07255350e292634b53c6ed9d0f3bafed7b5e81f66a28b802d9453073c34cd46",
+        "807376392902778a5d075709dc9d0308d14a3029307fa8e1bfd8ee1133c323c0",
+        "c5354cb4a40a14402baea203889b34524343ef8d92a67135ebd2463391e8fd0a",
+        "0843bd5568735832037851d004b0c26abf15d4ed3ba96253d8a591987dc4e184",
+        "43c3de78bd3254e4148d55126e8a6483cf7c2ffafcf64af8dbc1688879991922",
+        "f14f048a3f8537e1456a55b0ab44f529a2c4e26d21f2339808ced45b7e22c3f7",
+        "13e23ddaffa0e10fbf32d11044e25e7b11214d3c23ebdab995c15cfdefc42b6b",
+        "14e412b79db0f4532d419bbf519caf82313b74874e48f3eb78dc09a9c0022141",
+        "92c759429b6fc7436b18d1a5f894640cc1ed041c86ef68ff4fcea43ab30fccca",
+        "3d62e8728ea8a83833df4d6bb8b403e5528da6561bf4f548e017494a09cc2a52",
+        "4da61b72253bef2e4c9ab7f07c86b523aed81a9b2f9e9b20255dcd30e7430033",
+        "a419ac789958cbea5c0ae434ff9f8fd04172cc100a348afa8be5d8d213272cba",
+        "f0a8f550b306f10df833d6d39ae4c1f68f9e1f9be823af22194f692e0569563f",
+        "1879d8aaf035c3c4f56e9b6a7a131ead44342cf7cfdfc8621ab46ed4445b5cea",
+        "74e9d06ab27def2ff745dd57305aa001808059f0dea6366c3a3f16c0da7c0bd1",
+        "cdce0fe352071db4d541dd72237cb3a4660fa803e32588715a44946559f37ee3",
+        "15b95ecf51f7d6a48438d5ddf43aad327247c5b24851f5022ef609974763c05c",
+        "2e1ac48600a982be702cf09cccd62c599f5a6dbdbe38a5925bcdc50d5669fea0",
+        "2dc291bfc7836651e763b199cb8341ede40bbdce89f6d2df6ce1e7df1d3a16a1",
+        "7ec2024e6b0fd9b423f4d8a485c9a452749c6b06e8debd16a841abb41a6e1e40",
+        "a6f6397c7453c8f87a73ea152b8e7d60d6a833961ed1e59a191e107951d89fa2",
+        "d76e2a803c3633df57873bd4868a0c7deec919d3a8a1c39cde142d3bd6e7689c",
+        "bf798e27b06ce5926119361e92c88e85303cd5c1d42bbbe8f651e0f4223b86b5",
+        "f126edd89892f7e839af0dab0ee06e2b8126b87eb09dba757ee57b191a77d3f7",
+        "8f0b5a61cebaa4edf08a0329e9f505d88d17d36de7a9091cb8fd6ad5e866a25a",
+        "4afea49222ade512cbf2df3dd5274507f62bc27e4c6960906834c571e648987a",
+        "a5a75fd135f910c5402aa4922424874c002b70cfc57dfbe7db62d979fd15f225",
+        "8763480e0a57b2f8010dcf558abded933f60a4e49fac4af06ecc9cc71bed70de",
+        "d8f3b358d27c3b1f1f7160301947175c0dcf70c0dab93953b5f11d1fe0d5866b",
+        "75268076ebf23051e6dfb827d01110ba9f4d57cd159bace06757c512430af0f4",
+        "78bd537a3ca48ee5ae758d3eb7292756ce3b47a96417aad61e9d2717edf7d8a8",
+        "451e1e5fa0e51253ebfadbfcc3da3e64108bbf1415608c0980f5fe8d981b836e",
+        "8af0f583f1cb5931a318109a3604776be0a2b8c2f296b3d486b5ff5c16d28a20",
+        "ef87b3e486d44eb448dbb33e8df8ddd29d913c3e70a8f387b5945d1f1eff351a",
+        "7b8d72ff7fbf8ca812d67b4270c4b4c64b36236263ef47508a57d692f2457e3c",
+        "7d4210efa9339014f00eaec09f0b90016653dd02e10d825fa9a6e29f37dfbf69",
+        "6ecfba9f8814b3cb87866bbfe87795f244b6839c7b70ac50c3e06ecffa3e7974",
+        "d0b7aed12d19308e382ed71af7c380f530c5dfd6cb8d6e420f1b62eeca2db63d",
+        "5d4a51d66a433266a5248e85273c35ff97c7c9c05879057a4063ba4913273517",
+        "4ab644a8ddef49a213e740e53003ddaf0a892e50cf2f1cc9d0e7abcabe42f93a",
+        "d746a617f6606c4b52cb2d3a3d524b213210b76ace7b6d5648ddf83a25751774",
+        "add876c2f8f8f29bdecbbb1923213191a53deeb05ed32b795f4ef28b53e41250",
+        "d7601ff991919f9564a276f0c560d9895492106a55a07a0e2d82b0526db00706",
+        "1173c40fed1a23077eb39d653c94acd7a324a3d41cbdd2d30af11d2e2e7d1f20",
+        "5a8ec897a70a6049b1d4f1f7cef3c4eaca2f05c48203a79aed09779908cf1b28",
+        "8f714169f455d7ab6d6ac42b345e465d8bfe05211735740d433e6ab06b94be4b",
+        "bc706011ed1162af300493b6a55303c61c4ace4221a9c2a0d45a6394fd99f5d1",
+        "f1e48d9cf7be6c875a212cd0623a65dc53b987635d1c8e57acc6fb94a9879c44",
+        "e5cda43ddc22c0278c323506db15ee3c29beb2d4ee2a622e5678be03b63a94d1",
+        "de9fcdb3ede39bbe13c8ff40013ef5eabea13c73dee574ddcc12e8a917e5247a",
+        "516c459387077d42eca11970fa3e1f82860a13cf6a4c39595daacd43d0963ebc",
+        "aa1ace434ba853a70654021c069ac942228a3d5c21cf7a2bf9ab5f24850870fe",
+        "b3ec3fb7728b81b2493736ffa32f2a89381528314c3fbc6011ca4869f19e71f5",
+        "fcbc1165605f551c1ab3d37932a0fdddd641466ba2c2cc2737beb1e6d963db49",
+        "9e4d2d9540f24c73cbae4d7f0ceaeae566f35f9ea31dd32a0af2e51537cad14d",
+        "0ef417bdbaf7e9093aa4d32ad9eda56f8443c7974da8fae237e85c8c5b2677c9",
+        "d8615a563b26295b1a2a40de03ab51d473355c7e1af00c2dc7b0731e5344c3a0",
+        "787c3bc9d8b0d02ec7806ca864a9bdf45ef45fa30fd49c400131004d955ccbf2",
+        "fd8e775273dfc81435dd06b413a0c298ea7c3e4a75ae5c33366ce7d69e0c13b5",
+        "911dc2eff50bb0ba4a1931f480f5763ec6f0fe28c6f7895e1326fafcb218f7bb",
+        "b745a0b6ffbfcd895f488b866042f925a159cd4dcb525b475564508133f8d3df",
+        "8d59058c86fa57c83adc3bc4c0dce9ce5dc4f716fb0a964dbd311dfff005ed4f",
+        "dea5eb707d89c913d2aad7ab47d7c965779d7be996f856a0801978930a08c9b8",
+        "c8c6ccb7df81ad5143de0b6a585f7fbb5f0d34fe19e4a31e94bf5387af799dbd",
+        "4b03f864cff8802a820e15fc27da248ec03b33f622c85aaab9a63e0521e06bb7",
+        "80719ce426a0f433013bbfea80f597b5cef02eeb595e2f8584e3e81e0e3adf22",
+        "72420c04588398668b7f87317412c8a08796aea3e9bca56234ad01d22b013c37",
+        "def7b1408a93b12cfb88d1defad04abf1f336cf7fa913d06f0a4c55d0531b13d",
+        "e920bab9366961c5ea98038a999aba3b6963c37088ee72585d60d5867d209316",
+        "297cc1e4b560fc24989bceb49c18e61ecc2e9ddbef46e24d4212dd744e0b13ad",
+        "1aa510b1054e4cf44b511e0ed2f079b4cae16657b3f838d85d05d3b4f40ea504",
+        "c5d967c2e579fae115d2ca0edb83085c663de3c46e42eefee9ed7401c9f66ac3",
+        "580bd728aea114870dc12024a90b2d82ab6d1c8ceebea78aac34e65a9172b84b",
+        "409894fcddd9161c7387a27bcdfd2b4fbf33780a9fded0d9d773f9ba36d489b5",
+        "9f1b7b6592fed07fa8c248991a8d33eba5eab60ce8a64072e154e054b1c272bf",
+        "ab1ff10b722e69b9b6f4211814a3b224aa0987d2312d6a72d05d27cf85b56bb1",
+        "80557b37f418cf48b922555bb41fb9a6ec006c792f2d9f6434d94b6d732e40e5",
+        "9b4c2e212ba13d8f6bd9b50a9b2d4aa7688095f81ee7e93bd8729715a03fad67",
+        "af212e67c92bb87783529fa019758fefb3658cb79e301565baac19edb24b49bd",
+        "33a2ce98c75ffa03c613232042087c3d6c67ca6afdc2151fc60c58e0c91985d2",
+        "a7ad428e4a4cb4522f80a53f9cad037043d0808758863c380be35b154d96828b",
+        "9ac36d2598506f53d66d7e64818913caf7594e9172dbd3b7cf0124294ce59968",
+        "413609677e26e5b8d433157a19b37882a892a67e7862e213edd67051633cb4ff",
+        "b047adfa70a7c72ebc847504331b2e7ae599efa9846e499c16b682c21e88b1a3",
+        "9bead91ad36cc71309405081b25297b6ee1c68b2c2aebf1453381cc8e9f1a12d",
+        "525382329adb92b575f0d9ba725b6515097fc1b7c1ad1a513d9a8eaf55b6245b",
+        "bfbe8e111be4a3e52d825ee79cd50c060d830b86cf0765f7bd0b2aa93bdc4e24",
+        "fbb9f436245ca8b7c8ff345b7510922f9e3d042364cc94d44b09fc0fa9ee5578",
+        "650e25beacfc15e2cc3aed2603d6c6baf1a6cebe289b27b26942f2c8cc20a2e8",
+        "633b6f18f9c7b3a5cf7a21679b1c075befd0f9fbdf8389654b9e493f65c84d52",
+        "57e9212c03b0288a50698f4ac789caf3fadf5a5f58587469eb64aefd6c5802d7",
+        "6d9797bd8fc3cbc6146f640e8485c7da760c1ff206589be325105d3b9e7e9659",
+        "ff682241e4fd4125cf640b2af99eedf6cc2411313c8d500c6e3bc1476762c26d",
+        "e32c036e32ad67cf58665f61e20aba87dd0d16c0a4aa282f5b1ffd0bb8b81385"
+      ]
+    },
+    {
+      "name": "model-00004-of-00004.safetensors",
+      "bytes": 2716270024,
+      "sha256": "0a88b98e9f96270973f567e6a2c103ede6ccdf915ca3075e21c755604d0377a5",
+      "urls": [
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/model-00004-of-00004.safetensors",
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/model-00004-of-00004.safetensors"
+      ],
+      "blocks": [
+        "d9ec5bc9dab89c9a62a50f6e96240be38cd76399bc39c2b14354ae1b75fe5718",
+        "cd35f67b7c2373975ea9c9ba4c80c84a954ba1e368cf7b54073cc457b98153c0",
+        "63b879d8887362efed774a6a7798b7cebfffb7ffb4c5c30f79a87af1f9741c5b",
+        "7dc25bebfa12419e7f1c2c679e93b15d06d90358ea00a59feda1d9d509305201",
+        "7aadeb4f17adfd1b66f26c4d26e857bfe9957f298e01fb74e4565215bea3e921",
+        "c2c2d0aeaa7672032489ddbf652db183b6190c517872063fd307f7b48dd4f38a",
+        "3fe0d7c1f17b72dd166c045f2c697a40d6289091696b2c1d23f10998e61fa3a5",
+        "6b3ef19fc2294d3b79d2b0f22aeaf2bc9b90b8c44d94f88ea4c5f08f688db702",
+        "f96f835c3e04df6ac4f3c6aa760b12d8446ff887329f457be67ec845cc4a2ae7",
+        "ac94b7d5aa3eaa419603f1298b7363dc4d15a9302c04889418b1fe429c50085c",
+        "8bcd17328d620dea391a448215e80251451c5adfc16477b57cd486c1cefbf9d7",
+        "9d7cb3411742fb987c31e929161827353023c6c229ba677b16f0d4a2bd890490",
+        "652f14034af836ed30b2ad31f8fea5675a35cc2ea272e665b5911e986e8a1113",
+        "e95fe529909a2d4e442589c18462804119d927605a8ae1c345817dcce62a45f4",
+        "c739c0fcadd5a2353a3452774635d87da3d795b755e82305e58225ae347f0da4",
+        "b75c2c67c60b249f4b2db973461e7b28c5f4c64631bf5001566b6669335846f8",
+        "06f7784c7bde65cb097c6fcecf44be87451396e1836d41abd90ae0ea44df18ea",
+        "1708a7d1b455a2216c9a955d4d48b32e62ad039876c3687842a94197051d607e",
+        "6fbfb249830d7dd48d2cccf10a80857195fe682a8149e90c61aa8dddb37d1f2d",
+        "07b9f7f104640a785f816400f17aefc8d9f0ba299a17584828d7b49ad0ea2f09",
+        "24401f346920dceccad96e05fbee66d9b32ed133f627db275e67f7f7c27051ea",
+        "efa00e5b196e02d549d71c60c434aa8f7108af25724c00ca3a89e730702b48f8",
+        "779c469654d5de3a2ca4cd6b66a7a4b69adb01972ef4e27f4c9e7192b4f24334",
+        "8e87ecd1069be1ee340f58e87e48a85302bf5e773778a99e4d373c7ca9b352c9",
+        "31a888c9bd041cd75d968dc9f9e24ba726424107b82e747cf8b3bc7223558688",
+        "38b8ad035a3a6c52a7e754b06961cee45159c370094b92e0ec11735b6f9bbd46",
+        "820450bb5df779f7ce2753525578c1a4c46a2deaaeac4b3395bcb660ba466218",
+        "98e4a1265ee75ab95757c36abb42085b958921e4b22bfc68319c6e96ca9ed6da",
+        "81845462f4be7018d790fe1b5fac56c083cfa4bb49abac4d85fa668384febf30",
+        "4d47072dea5fffc61710b5bb7f569b81e83271093253ec7b8e2979867e33c9f0",
+        "db544505935f2920887e0ba5a97f016ae5b9a85da98837cc0bb9d8ae53a558c0",
+        "1dd876dbfe80ec2f98d18fac12271cc83b4240e86fa5916a876e50baba2c80f9",
+        "f7716829224f8f60134e93aea5698465dcf4bb0e6ea34a0780ed3827fb18839f",
+        "e2a931f66ceb8936b3a8d2c32b46f63d8131482d9e97f40b7cac8363a4b0bfde",
+        "bfe49446e601563a582e959e643dab27a9d83155817177eee8cc2f283fba3faf",
+        "1c787cd0bf66b10ffc54c4d0fa5e38b87aebe75d07888a390eaae8c4cdec45a5",
+        "c1c082621914fef8e43e8c08a03e6b326792a40360c70704ecde7ff982fdfb39",
+        "85fb4ae7f6cdb0e19c5f5a7ef9f84147dad4fe77bfd73e81776cf25702a3b0bd",
+        "77a488c43886b6941e7b0abb5550f75dc86540ff5b0eca3c0f79c88762f06999",
+        "a661d1b4011694c3849e921cb425f1f9019f13b76fb6a6d576ed6332ff32beaf",
+        "b5e4a40b08a008921ad0b9aadc1584c9293c5eb4668c05abdf1598f52c4f9ce8",
+        "4320e58dd3fc686098e53a08a5d115c9ef8ba74877d3a34c4ba5651180881ebf",
+        "e927de6dda01ebb909e2d6476663431a15dcd0c4230e1a5814886ad137ed4aa6",
+        "7a3042650458a0679e81556ff6c45449f0ea4245a336bf14d9a61e5155de55e4",
+        "68bc7435ac5c1adee9559e46922b999d2f494e90e95477b57605e940e2c298a5",
+        "a0814e5f1f85fc0b3e94d460cb8dd38bb2919292dbbbadb8f32f374a1b779dcb",
+        "295a269497a5cbcc06dc11892a35c0e4534b03407b1e9963f65b768b3f6ba473",
+        "6fe6a2e8d020dd017a949015c6ab8af6f6fbb129aa4f49348e70e126297bc213",
+        "b264637b034d755a108d66792cff4fa741b1c9446647fc2667f5eef6e69f9816",
+        "31ceda5d42336354aaeb7c680bb89030d1aab1f3e51336ded23f59f63b71c622",
+        "ececad0b406792df138b9fedb0056f922900ec2a5281ad376dfec2179a1329ec",
+        "2ec0186b4906790a1530ed7b18b40e6f359e19fce3733fefcfc9742926e3311c",
+        "ec011ac373029547d66a6852da025096f7fa2878f3771594659b74e4fcd2002b",
+        "6885fa17a20d28a42ccd65fe0c2657c9741a68def63f5dd87141fc554b9569d7",
+        "96b03c073d9e68dd8cd94d75f6ac652be0313420a5b1d0c4be5174bbc3f5425a",
+        "ce1188cd7f96405fdc5036f61bd52fc65152f5ab3607428e024f6b4bdf97b8f5",
+        "50d35fb31d8034be88a0eb671484cacbd5bea9020998e97d56f3259617f01215",
+        "8d54443f6c62b911ad86861bf6acbd257161b1cceb8825f5a30563f652c426d9",
+        "d0d1929536a136aa3c11a966eea1f4ded07605b187101389a63ef2139cd5c30a",
+        "f3f06889fd94c4c5b57c1774d237c39838d16f4e4902a57a14724ce4551c1afb",
+        "92801b5e1f546d34218286fa90e04776595198847e380948faf533884258a183",
+        "eaef88c0a553a706b437e476ab5f8e63646a64f3b36ac914f88dc3b6f6743266",
+        "e22017da1e1331632f92e032190cb3b8503e9af91a96d92c70d0cf8e670d6106",
+        "089e59ac209978068234fbebe793e73b8f68aa00a722815f337f3dbab21d24ea",
+        "76ebcfaa89e0c2778c2b251aaeb836a302b36f2178ff16abe55ff50c9879e607",
+        "1df03997c6923ae527bdf8bea5b19d77204b4c2bceb87bf8f64a03c3e8ca55ee",
+        "1c94be561e09172fc75894fd35235e4753c158a9c3f54998cc43143baf4f11d1",
+        "4529414d9b0c6db86e3918f21a9f1779905f6b0ebfe4789d464a105abcf511de",
+        "7db127cd8467b947b56b26a1def63769f0ee2c381e1349f2fe0683565bbb587b",
+        "14b7b2a74059db5aa05348b5606ae9d78cf6ca29593f24abcf20c073190f4bea",
+        "efbe610cca586d8022555ae4e2b78af60b1d6d927096f4530559597f5190b934",
+        "a3f7b8b6ec2efe19cd51a3b9f3a75623f5125a2990ece1854305693f061d5f0b",
+        "919f7a64ac87164c846e8bd5e716b2eb9695e337bfc94b2eb4661d0023def32f",
+        "69821fecd28729d159c97e0a8ea491a705e281b32d2458aefefd785c455640ca",
+        "0f52cbeeadd4e8567c8743d501b15c2cfdd6cf2e97cfc28547e5044461394859",
+        "05acaf80bc7e430fd635314b06da4240fbcb000e0b780b93395cf8bcdaeaeeb9",
+        "9291a683a5d67428a48af4c803507bea2b4094733e4db6ea2413931eb609144e",
+        "3a171cd1b41bc6ac0d28666b980f63e82c20908ee01f1fdc16077b8f020f0afb",
+        "1001d876446e804e4979a641474a0168414690bfce8e5a7ee59a6b2ca2808d37",
+        "6f8f1370159dc05669cca8cf44bdb5e1f3f1a625d6dca9b0a4ade6f3fcabf3a0",
+        "6718e8a7101e333afaecf99d2b7ab102091b66d6519f81a0dff464dba500895a"
+      ]
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "bytes": 67759,
+      "sha256": "520b2e05079402e9468a8701d03d1154d14b2599593afb6effa7fb60c1bff070",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/model.safetensors.index.json",
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/model.safetensors.index.json"
+      ]
+    },
+    {
+      "name": "preprocessor_config.json",
+      "bytes": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/preprocessor_config.json",
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/preprocessor_config.json"
+      ]
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 7032403,
+      "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/tokenizer.json",
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/tokenizer.json"
+      ]
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 10868,
+      "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/tokenizer_config.json",
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/tokenizer_config.json"
+      ]
+    },
+    {
+      "name": "video_preprocessor_config.json",
+      "bytes": 385,
+      "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/video_preprocessor_config.json",
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/video_preprocessor_config.json"
+      ]
+    },
+    {
+      "name": "vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/vocab.json",
+        "https://www.modelscope.cn/models/Qwen/Qwen3-VL-8B-Instruct/resolve/master/vocab.json"
+      ]
+    }
+  ],
+  "source": {
+    "fungi-vlm/.editorconfig": "0445fd7eb9994bc59f32d59d31f40a95e6c74e12b6fcf47122bf0c178e1452e0",
+    "fungi-vlm/.gitignore": "02d5505473c3c29e0979226865ea154b861af6aa46933e8d00f5229ede2d9c69",
+    "fungi-vlm/.vscode/extensions.json": "67103ce4898a4c9a6613bd94064525300ae89b758930166fb81c9c40584a20a8",
+    "fungi-vlm/.vscode/launch.json": "01a96c87e783cdb719262a3fcd546aa957e6847cd9dc4952f3a731a0b5f40a98",
+    "fungi-vlm/.vscode/settings.json": "f66f84492a082f5b157a31f616d2025ca5575eeb339bbdff3122c92b23c545ff",
+    "fungi-vlm/.vscode/tasks.json": "8835651e3ae78f799166d901525aee3af79c88ba770249300ba00169622a58f5",
+    "fungi-vlm/NOTICE.md": "1f417d071469a54557d298c99e4ce0214f5e146e96870cdde9abbeb18cef60c3",
+    "fungi-vlm/README.md": "a460cefc01b3ab88f9d8d641f10358164a5a852770069b8c114d3511b2cdb51c",
+    "fungi-vlm/assets/photo_holds.json": "b5581a6b987b4eede043472ab0a20adb0046afb96779fe8e1afa517b9b4b39d9",
+    "fungi-vlm/assets/qwen2b.json": "09fe6af5a703b9a38dd0683e1551b7213ea2a220141813c0b7c8d4ea72590e16",
+    "fungi-vlm/assets/qwen8b.json": "9df3a2fd06e31c707d461b75e0d5395f48183cc445032f4b885954c381f7e454",
+    "fungi-vlm/configs/laptop_2b.yaml": "a66a01f4b689b836ff283b1ed05ab619e55f6a548ad3c810f406bf0e76289092",
+    "fungi-vlm/configs/workstation_8b.yaml": "5ce269ea8687f4f7f3036fbe51de59cc9119778544a43540bbf17daf0e3acee4",
+    "fungi-vlm/docs/工作站部署.md": "3732836d50135e491914d7301515e9f2069bc6065c828210a35a01c2e900641f",
+    "fungi-vlm/docs/数据集审计.md": "5e4de3b1e4e4e50566225ced2c9098478b09d3177ae07eb10da4f0984ef99b4f",
+    "fungi-vlm/docs/笔记本验收.md": "bd2cc0347078da3c97206fbb1e8194e65843a07b3ca639a3547519eae7d23062",
+    "fungi-vlm/fungi/__init__.py": "8a9fcb7622176e6c89e64d773c89dbfca15221520422f1c2b2fe40305133c100",
+    "fungi-vlm/fungi/__main__.py": "bc1bfa49a37cd8fb4f9238c03eaa034ab57da3ecf65dce4ae55a6768f9209856",
+    "fungi-vlm/fungi/data/__init__.py": "cd9605a234cd8edaa8de4655b5d53cf37425903181cf4a99a2f279e6dfd3f900",
+    "fungi-vlm/fungi/data/assignment.py": "bcfc2d8c8fa0ae101d38855a854620654e8f42daf332b28aa279c2093d779b07",
+    "fungi-vlm/fungi/data/catalog.py": "698bdb5a15af880babb6d353d9007ca8b78becac2a762d86407e4719196fa4a9",
+    "fungi-vlm/fungi/data/dataset.py": "34910e3e9c709d0e14ced16976784237efba90902ae240e57f5ac21b22ce7fd6",
+    "fungi-vlm/fungi/data/grouping.py": "5001579397d161946904601838434b05748869a6983fb7c8ad09188f39988f51",
+    "fungi-vlm/fungi/data/inspect_images.py": "0573f9e6278ac2f26d8a76585d98b1132acbfb506268d6881e2224f87951f24b",
+    "fungi-vlm/fungi/data/near.py": "d1b65a1fe9d93fce2b96b1d0858bc353240e87926e54ffbd98dd65ba4ecb93cd",
+    "fungi-vlm/fungi/data/prepare.py": "7e38510c8d7b7696496364a5a1b76f956c05bae01160d4e95f251fadf137a6a8",
+    "fungi-vlm/fungi/data/review.py": "9e07a7aa3e439c0a1a84c354553df9672800b17992a725e91d365842aed1cfca",
+    "fungi-vlm/fungi/evaluation/__init__.py": "60a40cd296dda25a3ceb0ea7d3b680308e6a6f36057e2ecfb0857c83e926c3c9",
+    "fungi-vlm/fungi/evaluation/background.py": "04751fc56e703ee3ec2c00c9ebd2000fe8423d3641ee2675ee5821f89f86534b",
+    "fungi-vlm/fungi/evaluation/baseline.py": "19184a6d6b8ecd24d23dcbedd5cd61cf4ef3d5c0f4e10f5d2b6575d07f2f4ef5",
+    "fungi-vlm/fungi/evaluation/metrics.py": "fbe0a38156e008e79b72c5ed6cf747bb87fd7dd2899c453a0a6e8727b943a400",
+    "fungi-vlm/fungi/io.py": "e7265f3502216a460620266387d1adf9ba1cd71e652f8d124175c610e030a8ce",
+    "fungi-vlm/fungi/models/__init__.py": "1cb121cc2b83c9c38400a5029a9f4975e1426d3ece9d04d833f5b25499335e63",
+    "fungi-vlm/fungi/models/download.py": "d36005035f1c11f68dc3fb85a0a31bbe525730beaed96fccf1ceb5a25cce5d04",
+    "fungi-vlm/fungi/models/inspect_architecture.py": "2fa45ae21e5be32020983e13a107d7920d9f878d740082d866e5d11556b83d86",
+    "fungi-vlm/fungi/models/patches.py": "e218c44ad9754f95b5bf55875d04c90f0882c0e3cec309273906c11e1a9d6bbe",
+    "fungi-vlm/fungi/models/predict.py": "30dcdda86ed23527935b87704c5cae6d64f542a065654eba8912c6ef706acda6",
+    "fungi-vlm/fungi/models/qwen.py": "951cb2debfaa1bfbf1b1bfe60e501d49ded38c3f1fea9bf56f7746e9c25f9907",
+    "fungi-vlm/fungi/ops/__init__.py": "0007a5f80d6af6046f1151ce30409bd3f6a6583b2db5f37a64360c6db4c6cb90",
+    "fungi-vlm/fungi/ops/archives.py": "011cf9ee8d122f57175c05ddcdcb81aef770d876df2741f064227a1b509c8527",
+    "fungi-vlm/fungi/ops/meshes.py": "bb0ea3eb5a41ab550ec40ff28e8e07c3985f33b15863a8038fa361ca91aae674",
+    "fungi-vlm/fungi/ops/package.py": "0845d08ad973a13caf7174167390a5acffe8b3fd73266ef38a3bfd800807ca32",
+    "fungi-vlm/fungi/ops/preview.py": "2dc756d233f7a190536ed26ab5e3c26c60defaec77a86c7b05cc9d7dc41ec7c5",
+    "fungi-vlm/fungi/ops/runtime.py": "a58e9b0257d221d73c623d6ba1cec265c52d4c72e89b5729ed54c9bca65fa951",
+    "fungi-vlm/fungi/ops/workstation.py": "afc9550ee0da91a9c2d65bbd88e728513937642050517a5e6379b0bfae0e54a3",
+    "fungi-vlm/fungi/training/__init__.py": "1a9f2fb316345bbd28df29a353c9361599176291e88740cb810e12c17d7955d3",
+    "fungi-vlm/fungi/training/checkpoints.py": "8b59c25c28a5413915a923f9bf93c270ef66a86cfab34f27e1845b87205a69e7",
+    "fungi-vlm/fungi/training/engine.py": "d8bcaafefaeffc5eb44c4e439d98b24557120be11874d909fc51e6e4ca63b8b9",
+    "fungi-vlm/fungi/training/launch.py": "8891707b0215f2dca5fd681ddd1ad30ff0f77ac3fb7d7253b389a411ec79c6d0",
+    "fungi-vlm/pyproject.toml": "75fe00bd00c6bfce1b470ff05f8b97e08b83ddbfc854559aedf5b2680b8ea96a",
+    "fungi-vlm/requirements-win-cu126.lock": "e59e34b1bea367c4104c94bb6f9f3782919e3034c8988d1b0370d9ad85909f65",
+    "fungi-vlm/requirements.txt": "ad20ac9f76b491e8451bb0964c608e64955973695783ded8ef3adbaaa00af439",
+    "fungi-vlm/scripts/Setup-Windows.cmd": "51f43717c3160d1239171d5fb463848c2c81d473f769463c3436dbf289a0a278",
+    "fungi-vlm/scripts/audit-glb.cjs": "ccbd355bfacafce46a16e20824d530f89cb4c59d249fd455b4c5d6930c2ed7de",
+    "fungi-vlm/scripts/check-patch.py": "010b6f2a449b33be803ea77d0e8e8559716b84f02eb727384296dd63e936f462",
+    "fungi-vlm/scripts/check-pipeline.py": "3d8604a9c2b6a2d77d869152346ddbeb0d5cfcb036760f5b2591fc12530da1fe",
+    "fungi-vlm/scripts/check-processor.py": "2c65e4d697dfd37f4b5c76027393695658cd17a803f6ac43316ff4f9573dc491",
+    "fungi-vlm/scripts/check-review.py": "11a5a1a29f38d1f21b87be8efedb1cc971b815b0d1542171e2ebf37f8f19eca1",
+    "fungi-vlm/scripts/check-viewer.py": "d974529bbf23f0b290c97afa528c237ffb2c50f4ad769571bb603cbadc836cc7",
+    "fungi-vlm/scripts/compare-runs.py": "912c782845978923c40840aab201b7312fbb6a752707d306abc5f65aedd9f0ab",
+    "fungi-vlm/scripts/deploy.ps1": "0b436471f6fa7f3f8d560bcc9185fa4f99d2ef5fe38e0c99ba11bfc541cd6135",
+    "fungi-vlm/scripts/linux.sh": "039546f4e27a635559df3933451442e475bca3d55f404c1a70317ff5178a5956",
+    "fungi-vlm/scripts/lock-wheels.py": "608835bc89bd3acf93e2ca20ec5eb34f8f485aff5a092cb6dc580e93dbbddb95",
+    "fungi-vlm/scripts/setup.ps1": "a8a4dbb40d548ace47832b52619bd33d1cad96fd400742041a18ed7bc0741709",
+    "fungi-vlm/scripts/workstation.ps1": "bab37bd0c9b4e5bdda5f4856bf0d175f4f9c138097bd14e53a999d8efd7c6cc1",
+    "fungi-vlm/tests/test_assignment.py": "977816e9e5a6430c76c6eead37ce73de8f3225d517ef8c3f0189c846333bdcad",
+    "fungi-vlm/tests/test_core.py": "2a26aa4eadced5091cfd9716d73323642232db27785a9727c2032da2a89723f5",
+    "fungi-vlm/tests/test_pipeline.py": "e504ebfa15cb804bbf589dea9d3e95da6fe71adfaf405d1e695cb059d00eb178",
+    "fungi-vlm/ui/assignment.html": "df943fa72d96f543dfca5dfd5e874e3b814307609f8680bc09ad2250df92e5e2",
+    "fungi-vlm/ui/catalog.html": "ba5602be8ed069a928d835717d4a1913cbc64104e321abd44f0c71b34b22b61e",
+    "fungi-vlm/ui/review.html": "79bfb3a609fb40145e7737b756548bda02ba7a51ed23e074a877d5df40990fd7",
+    "fungi-vlm/ui/viewer.html": "d06235b4d263f1f0e76141b7bf8874fbdffce653c2f8157e7a3148df0d2b65b5",
+    "fungi-vlm/ui/viewer.js": "669f31ea8ef89b3642cb65231e5507b29d710eb2318e526f1f73c005d8365c78",
+    "fungi-vlm/野生菌分类.code-workspace": "93ac4e5122857a83cfe41499362b7c9730fcf93f5c4eb1e47ba02cf56fe7a4df"
+  }
+}

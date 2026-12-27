@@ -4,3 +4,24 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 /models/
+
+# Local training, transfer and authentication material stays off GitHub.
+*.key
+*.aes
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.nupkg
+*.whl
+*.zip
+*.partial
+*.log
+.env
+.local/
+/FungiDrop/
+/runs/
+/artifacts/
+/wheelhouse/
+/runtime/
+/delivery/cache/

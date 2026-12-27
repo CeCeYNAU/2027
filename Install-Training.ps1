@@ -3,6 +3,8 @@
 param(
     [string]$ResourceDir = 'D:\FungiDrop',
     [ValidateSet(448,512,640)][int]$Pixels = 640,
+    [ValidateRange(1,12)][int]$Jobs = 6,
+    [switch]$Online,
     [switch]$StartTraining,
     [switch]$VerifyOnly
 )
@@ -23,6 +25,10 @@ $env:HF_HUB_DISABLE_TELEMETRY='1'
 $env:CUDA_DEVICE_ORDER='PCI_BUS_ID'
 $env:PYTHONPATH=''
 $env:PIP_NO_INDEX='1'
+# Keep this launcher isolated from any previous workstation or laptop run.
+foreach ($setting in 'FUNGI_MODEL_8B','FUNGI_DATA','FUNGI_RUNS') {
+    [Environment]::SetEnvironmentVariable($setting, $null, 'Process')
+}
 
 function Get-StreamDigest([IO.Stream]$Stream) {
     $hash = [Security.Cryptography.SHA256]::Create()
@@ -121,23 +127,32 @@ try {
     $log=Join-Path $Project ('runs\workstation-'+(Get-Date -Format 'yyyyMMdd-HHmmss')+'.log')
     Start-Transcript -LiteralPath $log -Append | Out-Null
     $startedLog=$true
-    Write-Stage 'Checking offline delivery and exact Git version'
-    if (-not [IO.File]::Exists($IndexFile)) { throw "Missing $IndexFile. Wait for the resource transfer." }
-    if ((Get-LocalDigest $IndexFile) -ne $ExpectedIndex) { throw 'This resource index does not match the tested Git build.' }
-    $index=Get-Content -Raw -Encoding UTF8 -LiteralPath $IndexFile | ConvertFrom-Json
-    if ($index.mode -ne 'workstation') { throw 'Expected the 8B workstation kit.' }
     Add-Type -AssemblyName System.IO.Compression.FileSystem
-    $archives=@{}
-    foreach ($name in $Names) {
-        Write-Stage "Verifying $name"
-        $archives[$name]=Find-Archive $name $index.files.PSObject.Properties[$name].Value
-    }
-    Test-GitSource $archives['fungi-vlm.zip']
-    Write-Stage 'All four archives and all 74 Git source files matched.'
-    if ($VerifyOnly) { return }
-    foreach ($name in $Names[1..3]) {
-        Write-Stage "Installing verified resources from $name"
-        Add-OfflineResources $archives[$name]
+    if ($Online) {
+        Write-Stage 'Checking GitHub data and official model sources'
+        . (Join-Path $PSScriptRoot 'delivery\Receive.ps1')
+        Receive-WorkstationFiles
+        if ($VerifyOnly) { return }
+        Write-Stage 'Installing the verified research data'
+        Add-OfflineResources (Join-Path $ResourceDir 'fungi-data.zip')
+    } else {
+        Write-Stage 'Checking offline delivery and exact Git version'
+        if (-not [IO.File]::Exists($IndexFile)) { throw "Missing $IndexFile. Use -Online to fetch resources." }
+        if ((Get-LocalDigest $IndexFile) -ne $ExpectedIndex) { throw 'This resource index does not match the tested Git build.' }
+        $index=Get-Content -Raw -Encoding UTF8 -LiteralPath $IndexFile | ConvertFrom-Json
+        if ($index.mode -ne 'workstation') { throw 'Expected the 8B workstation kit.' }
+        $archives=@{}
+        foreach ($name in $Names) {
+            Write-Stage "Verifying $name"
+            $archives[$name]=Find-Archive $name $index.files.PSObject.Properties[$name].Value
+        }
+        Test-GitSource $archives['fungi-vlm.zip']
+        Write-Stage 'All four archives and all 74 Git source files matched.'
+        if ($VerifyOnly) { return }
+        foreach ($name in $Names[1..3]) {
+            Write-Stage "Installing verified resources from $name"
+            Add-OfflineResources $archives[$name]
+        }
     }
     Push-Location -LiteralPath $Project
     try {
